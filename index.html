@@ -3036,15 +3036,15 @@ const cnt=T.reduce((m,x)=>m+x[1].length,0);
 app.innerHTML=`<div class="sh" style="--c:${c}"><button class="bk" onclick="nav('')">→</button><span class="pl">${n}</span></div>
 <div class="bn" style="--c:${c}"><div class="ic">${ic}</div><div><h2>${n}</h2><div class="mu">${cnt} ملفات واختبارات تعمل</div></div></div>
 <div class="tabs" style="--c:${c}">${T.length?T.map((x,i)=>`<button class="${i===t?"on":""}" onclick="st.tab=${i};render()">${x[0]}</button>`).join(""):""}</div>${items.join("")}`;if(!st.k)scrollTo(0,0)}
-function nodeEl(n,d,p){const[t,g,k]=n,C=["#9BE564","#34D399","#38BDF8","#A78BFA","#FBBF24"][d%5],ch=k&&k.length,[a,...r]=t.split(":");
+function nodeEl(n,d,p){const[t,g,k,cl,rd]=n,C=cl||p||["#9BE564","#34D399","#38BDF8","#A78BFA","#FBBF24"][d%5],ch=k&&k.length,[a,...r]=t.split(":");
 const e=document.createElement("div");e.className="nd"+(d<1?" op":"");if(g)e.dataset.g=g;
-e.innerHTML=`<div class="nr" style="--c:${C}"><span class="ar">${ch?"◂":"•"}</span><span class="tx"><b>${a}</b>${r.length?`<span class="r">:${r.join(":")}</span>`:""}</span>${g?`<span class="bg" style="--k:${CG[g][1]}" data-g="${g}">${CG[g][0]}</span>`:""}</div>`;
+e.innerHTML=`<div class="nr" style="--c:${C}"><span class="ar">${ch?"◂":"•"}</span><span class="tx"${rd?' style="color:#FF3B30;font-weight:700"':""}><b>${a}</b>${r.length?`<span class="r">:${r.join(":")}</span>`:""}</span>${g?[...g].map(x=>`<span class="bg" style="--k:${CG[x][1]}" data-g="${x}">${CG[x][0]}</span>`).join(""):""}</div>`;
 const row=e.firstChild;
 row.onclick=()=>{if(ch)e.classList.toggle("op")};
-if(g)row.querySelector(".bg").onclick=ev=>{ev.stopPropagation();pick(g)};
-if(ch){const w=document.createElement("div");w.className="kids";k.forEach(x=>w.appendChild(nodeEl(x,d+1)));e.appendChild(w)}
+if(g)row.querySelectorAll(".bg").forEach(b=>b.onclick=ev=>{ev.stopPropagation();pick(b.dataset.g)});
+if(ch){const w=document.createElement("div");w.className="kids";k.forEach(x=>w.appendChild(nodeEl(x,d+1,cl||p)));e.appendChild(w)}
 return e}
-function members(n,path,out){const[t,g,k]=n,p=path.concat(t.split(":")[0]);if(g)out.push([g,p.slice(1).join(" ← ")]);(k||[]).forEach(x=>members(x,p,out))}
+function members(n,path,out){const[t,g,k]=n,p=path.concat(t.split(":")[0]);if(g)[...g].forEach(x=>out.push([x,p.slice(1).join(" ← ")]));(k||[]).forEach(x=>members(x,p,out))}
 function map(){act=null;app.innerHTML=`<div class="sh"><button class="bk" onclick="nav('${CM.b}')">→</button><span class="pl" style="--c:${CM.c}">${CM.p}</span></div>
 <h3>${CM.t}</h3><div class="mu" style="margin-bottom:10px">اضغط الفرع لفتحه. العلامات الملونة تجمع المعلومات المتشابهة: اضغط عليها لترى التشابه والاختلاف.</div>
 <div class="lg2">${Object.keys(CG).map(g=>`<button data-g="${g}" style="--k:${CG[g][1]}" onclick="pick('${g}')">${CG[g][0]} ${CG[g][2]}</button>`).join("")}</div>
@@ -3054,9 +3054,9 @@ function pick(g){if(act===g){act=null}else act=g;
 document.querySelectorAll(".lg2 button").forEach(b=>b.classList.toggle("on",b.dataset.g===act));
 document.querySelectorAll("#tree .nd").forEach(e=>{e.classList.remove("dim","hl");e.style.removeProperty("--k")});
 const sh=$("#sheet");if(!act){sh.innerHTML="";return}
-const d=CG[g];document.querySelectorAll("#tree .nd").forEach(e=>{if(e.dataset.g===g){e.classList.add("hl");e.style.setProperty("--k",d[1]);let p=e.parentElement;while(p&&p.id!=="tree"){if(p.classList.contains("nd"))p.classList.add("op");p=p.parentElement}}else if(e.dataset.g)e.classList.add("dim")});
+const d=CG[g];document.querySelectorAll("#tree .nd").forEach(e=>{if((e.dataset.g||"").includes(g)){e.classList.add("hl");e.style.setProperty("--k",d[1]);let p=e.parentElement;while(p&&p.id!=="tree"){if(p.classList.contains("nd"))p.classList.add("op");p=p.parentElement}}else if(e.dataset.g)e.classList.add("dim")});
 const o=[];members(CT,[],o);
-sh.innerHTML=`<div class="sheet" style="--k:${d[1]}"><button class="x" onclick="pick('${g}')">✕</button><h4>${d[0]} ${d[2]}</h4><p class="s">✔ التشابه: ${d[3]}</p><p class="d">✖ الاختلاف: ${d[4]}</p><ul>${o.filter(x=>x[0]===g).map(x=>`<li>${x[1]}</li>`).join("")}</ul></div>`}
+sh.innerHTML=`<div class="sheet" style="--k:${d[1]}"><button class="x" onclick="pick('${g}')">✕</button><h4>${d[0]} ${d[2]}</h4><p class="s">✔ التشابه: ${d[3]}</p><p class="d">✖ الاختلاف: ${d[4]}</p><ul>${o.filter(x=>x[0]===g).map((x,i)=>`<li onclick="jn(${i})" style="cursor:pointer">↩ ${x[1]}</li>`).join("")}</ul></div>`}
 
 const sh0=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const LS={get(k){try{return JSON.parse(localStorage.getItem("sciteam_mcq_v2:"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("sciteam_mcq_v2:"+k,JSON.stringify(v))}catch(e){}}};
