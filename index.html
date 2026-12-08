@@ -242,7 +242,7 @@ img,svg,video{max-width:100%}
 .pt-e{margin-top:8px;font-size:13.5px;line-height:1.7;color:#cdd9d1}
 #lgw .yr.y26{background:#FF5A2C;color:#fff}#lgw .yr.y25{background:#FBBF24}#lgw .yr.y24{background:#4ADE80}#lgw .yr.y23{background:#38BDF8}#lgw .yr.y22{background:#C084FC}#lgw .yr.y21{background:#F472B6}
 #lgw .yr.y26,#lgw .yr.y25,#lgw .yr.y24,#lgw .yr.y23,#lgw .yr.y22,#lgw .yr.y21{color:#000!important}
-</style></head><body><script>addEventListener("error",function(e){try{var b=document.getElementById("errbox");if(!b){b=document.createElement("div");b.id="errbox";b.style.cssText="position:fixed;left:8px;right:8px;bottom:8px;z-index:99;background:#7f1d1d;color:#fff;padding:10px 12px;border-radius:14px;font:12px/1.5 sans-serif;direction:ltr;text-align:left";b.onclick=function(){b.remove()};document.body.appendChild(b)}b.textContent="Error: "+(e.message||e.error)+" @"+(e.lineno||"")}catch(x){}});</script>
+.rchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.rchips .rh{width:100%;font-size:12.5px;color:var(--mu)}.rc{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--bd);font-weight:700}.rc.on{background:var(--lm);color:#05130a;border-color:var(--lm)}</style></head><body><script>addEventListener("error",function(e){try{var b=document.getElementById("errbox");if(!b){b=document.createElement("div");b.id="errbox";b.style.cssText="position:fixed;left:8px;right:8px;bottom:8px;z-index:99;background:#7f1d1d;color:#fff;padding:10px 12px;border-radius:14px;font:12px/1.5 sans-serif;direction:ltr;text-align:left";b.onclick=function(){b.remove()};document.body.appendChild(b)}b.textContent="Error: "+(e.message||e.error)+" @"+(e.lineno||"")}catch(x){}});</script>
 <div id="shell"><div id="app"></div><div id="lgw">
 <div class="w">
 <h1>مراجعة الطب البشري</h1><p class="sub">الهيئة الطلابية · جامعة حمص</p>
@@ -902,7 +902,217 @@ try{var BASE=`العضلة الجبهية القذالية|Musculus occipitofron
 الشريان الشظوي|Arteria fibularis|Fibular artery|3
 الفرع المنعطف للشظية|Arteria circumflexa fibulae|Circumflex fibular artery|3
 الوريد المأبضي|Vena poplitea|Popliteal vein|3
-الوريد الفخذي|Vena femoralis|Femoral vein|3`.split("\n").map(l=>l.split("|"));
+الوريد الفخذي|Vena femoralis|Femoral vein|3
+الناتئ|Processus|Process|2
+الحدبات|Tuberositates|Tuberosities|2
+الأحدوبة|Tuberositas|Tuberosity|2
+الحديبة|Tuberculum|Tubercle|2
+الحدبة|Eminentia / Tuber|Eminence / Tuber|2
+اللقمة|Condylus|Condyle|2
+اللقيمة|Epicondylus|Epicondyle|2
+الشوكة|Spina|Spine|2
+الثلمة|Incisura|Notch|2
+الثلم|Sulcus|Groove / Sulcus|2
+الحفرة|Fossa|Fossa|2
+العرف|Crista|Crest|2
+الثقبة|Foramen|Foramen|2
+الحافة|Margo|Margin / Border|2
+الزاوية|Angulus|Angle|2
+الخط|Linea|Line|2
+انطباع الرباط الضلعي الترقوي|Impressio ligamenti costoclavicularis|Costoclavicular ligament impression|2
+ثلم العضلة تحت الترقوة|Sulcus musculi subclavii|Subclavian muscle groove|2
+الحديبة المخروطية|Tuberculum conoideum|Conoid tubercle|2
+خط شبه المنحرف|Linea trapezoidea|Trapezoid line|2
+العظم الكتفي|Scapula|Scapula|2
+الأخرم|Acromion|Acromion|2
+الناتئ الغرابي|Processus coracoideus|Coracoid process|2
+الثلمة الكتفية|Incisura scapulae|Suprascapular notch|2
+العصب فوق الكتفي|Nervus suprascapularis|Suprascapular nerve|2
+الناتئ الأخرمي|Processus acromialis|Acromial process|2
+الحفرة فوق الشوكة|Fossa supraspinata|Supraspinous fossa|2
+الحفرة تحت الشوكة|Fossa infraspinata|Infraspinous fossa|2
+الثلمة الشوكية الحقانية|Incisura spinoglenoidalis|Spinoglenoid notch|2
+الجوف الحقاني|Cavitas glenoidalis|Glenoid cavity|2
+الحديبة فوق الحقانية|Tuberculum supraglenoidale|Supraglenoid tubercle|2
+الحديبة تحت الحقانية|Tuberculum infraglenoidale|Infraglenoid tubercle|2
+العضد|Humerus|Humerus|2
+رأس العضد|Caput humeri|Head of humerus|2
+العنق التشريحي|Collum anatomicum|Anatomical neck|2
+العنق الجراحي|Collum chirurgicum|Surgical neck|2
+الحديبة الكبيرة|Tuberculum majus|Greater tubercle|2
+الحديبة الصغيرة|Tuberculum minus|Lesser tubercle|2
+عرف الحديبة الكبيرة|Crista tuberculi majoris|Crest of greater tubercle|2
+عرف الحديبة الصغيرة|Crista tuberculi minoris|Crest of lesser tubercle|2
+الثلم بين الحديبتين|Sulcus intertubercularis|Intertubercular groove|2
+الرؤيس|Capitulum|Capitulum|2
+الأحدوبة الدالية|Tuberositas deltoidea|Deltoid tuberosity|2
+اللقمة الوحشية|Condylus lateralis|Lateral condyle|2
+اللقمة الإنسية|Condylus medialis|Medial condyle|2
+البكرة|Trochlea|Trochlea|2
+اللقيمة الوحشية|Epicondylus lateralis|Lateral epicondyle|2
+اللقيمة الإنسية|Epicondylus medialis|Medial epicondyle|2
+العضلات القابضة للساعد|Musculi flexores antebrachii|Forearm flexor muscles|2
+العضلات الباسطة للساعد|Musculi extensores antebrachii|Forearm extensor muscles|2
+الحفرة الكعبرية|Fossa radialis|Radial fossa|2
+الحفرة المنقارية|Fossa coronoidea|Coronoid fossa|2
+الحفرة الزجية|Fossa olecrani|Olecranon fossa|2
+الناتئ الزجي|Olecranon|Olecranon process|2
+الكعبرة|Radius|Radius|2
+عظم زورقي|Os scaphoideum|Scaphoid bone|2
+عظم هلالي|Os lunatum|Lunate bone|2
+الثلمة الكعبرية|Incisura radialis|Radial notch|2
+عنق الكعبرة|Collum radii|Neck of radius|2
+الأحدوبة الكعبرية|Tuberositas radii|Radial tuberosity|2
+العرف الكاب|Crista musculi supinatoris|Supinator crest|2
+الغشاء بين العظمين|Membrana interossea antebrachii|Interosseous membrane|2
+الثلمة الزندية|Incisura ulnaris|Ulnar notch|2
+الحديبة الظهرية|Tuberculum dorsale|Dorsal tubercle|2
+الزند|Ulna|Ulna|2
+المفصل الكعبري الزندي|Articulatio radioulnaris|Radioulnar joint|2
+العظم المثلثي|Os triquetrum|Triquetral bone|2
+الثلمة البكرية|Incisura trochlearis|Trochlear notch|2
+الأحدوبة الزندية|Tuberositas ulnae|Ulnar tuberosity|2
+الحفرة الاستلقائية|Fossa musculi supinatoris|Supinator fossa|2
+الرسغ|Carpus|Carpus|2
+الأمشاط|Ossa metacarpi|Metacarpals|2
+السلاميات|Phalanges|Phalanges|2
+الإبهام|Pollex|Thumb|2
+السبابة|Index|Index finger|2
+الخنصر|Digitus minimus|Little finger|2
+الوسطى|Digitus medius|Middle finger|2
+البنصر|Digitus anularis|Ring finger|2
+عظام الرسغ|Ossa carpi|Carpal bones|2
+قيد القابضات|Retinaculum musculorum|Flexor retinaculum flexorum|2
+الحمصي|Os pisiforme|Pisiform|2
+المربعي|Os trapezium|Trapezium|2
+المنحرفي|Os trapezoideum|Trapezoid|2
+الكبير|Os capitatum|Capitate|2
+الكلابي|Os hamatum|Hamate|2
+الشص الكلابي|Hamulus ossis hamati|Hook of hamate|2
+السلامى القريبة|Phalanx proximalis|Proximal phalanx|2
+السلامى البعيدة|Phalanx distalis|Distal phalanx|2
+السلامى الوسطى|Phalanx media|Middle phalanx|2
+العظام السمسمانية|Ossa sesamoidea|Sesamoid bones|2
+تحت الترقوة|Musculus subclavius|Subclavius|2
+المنشارية الأمامية|Musculus serratus anterior|Serratus anterior|2
+رافعة الكتف|Musculus levator scapulae|Levator scapulae|2
+المعينية الصغيرة|Musculus rhomboideus minor|Rhomboid minor|2
+المعينية الكبيرة|Musculus rhomboideus major|Rhomboid major|2
+باسطة الإصبع الصغرى|Musculus extensor digiti minimi|Extensor digiti minimi|2
+القص|Sternum|Sternum|2
+غضاريف الأضلاع|Cartilagines costales|Costal cartilages|2
+سفاق العضلة المائلة البطنية الخارجية|Aponeurosis musculi|Aponeurosis of external abdominal oblique muscle obliqui externi abdominis|2
+عصب صدري|Nervus pectoralis|Pectoral nerve|2
+اللفافة الترقوية الصدرية|Fascia clavipectoralis|Clavipectoral fascia|2
+العصب الصدري الطويل|Nervus thoracicus longus|Long thoracic nerve|2
+التجنح الكتفي|Scapula alata|Winged scapula|2
+فقرات قطنية|Vertebrae lumbales|Lumbar vertebrae|2
+عرف عجزي ناصف|Crista sacralis mediana|Median sacral crest|2
+العصب الكتفي الظهري|Nervus dorsalis scapulae|Dorsal scapular nerve|2
+العصب تحت الكتفي السفلي|Nervus subscapularis inferior|Lower subscapular nerve|2
+الفسحة المثلثة|Spatium axillare mediale|Triangular space|2
+الفسحة الرباعية|Spatium axillare laterale|Quadrangular space|2
+الحيز الإبطي السفلي|Intervallum humerotricipitale|Lower axillary space|2
+الشريان العميق العضدي|Arteria profunda brachii|Deep artery of arm|2
+مثلث الإصغاء|Trigonum auscultationis|Triangle of auscultation|2
+اللفافة|Fascia|Fascia|2
+اللفافة الصدرية|Fascia pectoralis|Pectoral fascia|2
+اللفافة الإبطية|Fascia axillaris|Axillary fascia|2
+حفرة الإبط|Axilla|Armpit|2
+الغشاء الضلعي الغرابي|Membrana costocoracoidea|Costocoracoid membrane|2
+الوريد الرأسي|Vena cephalica|Cephalic vein|2
+الشريان الصدري الأخرمي|Arteria thoracoacromialis|Thoracoacromial artery|2
+العصب الصدري الوحشي|Nervus pectoralis lateralis|Lateral pectoral nerve|2
+الرباط المعلق للإبط|Ligamentum suspensorium axillae|Suspensory ligament of axilla|2
+الحفرة الإبطية|Fossa axillaris|Axillary fossa|2
+اللفافة العضدية|Fascia brachii|Brachial fascia|2
+حافة الشفا الحقاني|Margo labri glenoidalis|Glenoid labrum margin|2
+لفافة ساعدية|Fascia antebrachii|Antebrachial fascia|2
+الحفرة المرفقية|Fossa cubitalis|Cubital fossa|2
+السفاق الراحي|Aponeurosis palmaris|Palmar aponeurosis|2
+قيد القابضات|Retinaculum musculorum flexorum|Flexor retinaculum|2
+نفق الرسغ|Canalis carpi|Carpal tunnel|2
+الأوتار|Tendines|Tendons|2
+السلامى القريبة للإبهام|Phalanx proximalis pollicis|Proximal phalanx of thumb|2
+القوس الليفية لقابضة الرسغ الزندية|Arcus tendineus musculi flexoris carpi ulnaris|Fibrous arch of flexor carpi ulnaris|2
+قيد الباسطات|Retinaculum musculorum extensorum|Extensor retinaculum|2
+منشقة المشرحين|Foveola radialis|Anatomical snuffbox|2
+ميزابة النبض|Sulcus radialis|Pulse groove|2
+الأغماد الزلالية للقابضات|Vaginae synoviales tendinum|Synovial sheaths of flexors|2
+الغمد الزندي|Vagina synovialis flexorum|Ulnar bursa communis musculorum|2
+الغمد الكعبري|Vagina synovialis tendinis longi|Radial bursa musculi flexoris pollicis|2
+عضلات الإصبع الصغرى|Musculi hypothenares|Hypothenar muscles|2
+الخرطوميات|Musculi lumbricales|Lumbricals|2
+مقابلة الخنصر|Musculus opponens digiti minimi|Opponens digiti minimi|2
+أوتار القابضة العميقة|Tendines musculi flexoris digitorum profundi|Flexor digitorum profundus tendons|2
+العضلات بين العظمية|Musculi interossei|Interosseous muscles|2
+العضلات بين العظمية الظهرية|Musculi interossei dorsales|Dorsal interosseous muscles|2
+تعصيب ودي|Innervatio sympathica|Sympathetic innervation|2
+النخاع الشوكي|Medulla spinalis|Spinal cord|2
+القناة الفقرية للعمود الفقري|Canalis vertebralis columnae vertebralis|Vertebral canal of the vertebral column|2
+العصب الشوكي|Nervus spinalis|Spinal nerve|2
+الفقرات الرقبية|Vertebrae cervicales|Cervical vertebrae|2
+الأعصاب الشوكية الرقبية|Nervi spinales cervicales|Cervical spinal nerves|2
+الجذع الودي الرقبي|Truncus sympathicus cervicalis|Cervical sympathetic trunk|2
+الجذع العلوي|Truncus superior|Superior trunk|2
+الجذر الرقبي|Radix cervicalis|Cervical root|2
+الجذع المتوسط|Truncus medius|Middle trunk|2
+الجذع السفلي|Truncus inferior|Inferior trunk|2
+الجذر الصدري|Radix thoracica|Thoracic root|2
+الحبال (الحزم)|Fasciculi|Cords (Fascicles)|2
+حزمة خلفية|Fasciculus posterior|Posterior cord|2
+الجذر الإنسي للعصب الناصف|Radix medialis nervi mediani|Medial root of the median nerve|2
+عصب تحت الترقوة|Nervus subclavius|Subclavian nerve|2
+العصب تحت الكتفي العلوي|Nervus subscapularis superior|Upper subscapular nerve|2
+العصب تحت الكتفي الأوسط|Nervus thoracodorsalis|Thoracodorsal nerve|2
+العصب الجلدي الساعدي الأنسي|Nervus cutaneus antebrachii medialis|Medial antebrachial cutaneous nerve|2
+العصب الجلدي العضدي الأنسي|Nervus cutaneus brachii medialis|Medial brachial cutaneous nerve|2
+العصب الصدري الأنسي|Nervus pectoralis medialis|Medial pectoral nerve|2
+الشريان المنعطف العضدي الخلفي|Arteria circumflexa humeri posterior|Posterior circumflex humeral artery|2
+حيز إبطي سفلي|Spatium intermusculare humerotricipitale|Triangular interval|2
+ثلم العصب الكعبري|Sulcus nervi radialis|Radial groove|2
+عصب جلدي عضدي خلفي|Nervus cutaneus brachii posterior|Posterior brachial cutaneous nerve|2
+عصب جلدي عضدي وحشي سفلي|Nervus cutaneus brachii lateralis inferior|Inferior lateral brachial cutaneous nerve|2
+عصب جلدي ساعدي خلفي|Nervus cutaneus antebrachii posterior|Posterior antebrachial cutaneous nerve|2
+أعصاب إصبعية ظهرية|Nervi digitales dorsales|Dorsal digital nerves|2
+مفصل المرفق|Articulatio cubiti|Elbow joint|2
+مفصل الرسغ|Articulatio radiocarpalis|Wrist joint|2
+عضلات الضرة|Musculi thenares|Thenar muscles|2
+فسحة وربية أولى|Spatium intercostale primum|First intercostal space|2
+الصدري الأخرمي|Thoracoacromialis|Thoracoacromial|2
+الصدري الوحشي|Thoracicus lateralis|Lateral thoracic|2
+فرع منعطف كتفي|Ramus circumflexus scapulae|Circumflex scapular branch|2
+منعطف عضدي أمامي|Circumflexa humeri anterior|Anterior humeral circumflex|2
+منعطف عضدي خلفي|Circumflexa humeri posterior|Posterior humeral circumflex|2
+شريان راجع كعبري|Arteria recurrens radialis|Radial recurrent artery|2
+الشريان الراجع بين عظمين|Arteria recurrens interossea|Interosseous recurrent artery|2
+الشريان الجانبي الزندي العلوي|Arteria collateralis ulnaris superior|Superior ulnar collateral artery|2
+الشريان الجانبي الزندي السفلي|Arteria collateralis ulnaris inferior|Inferior ulnar collateral artery|2
+القوس الراحية العميقة|Arcus palmaris profundus|Deep palmar arch|2
+الفرع الراجع الكعبري|Ramus recurrens radialis|Radial recurrent branch|2
+الفرع الراحي السطحي|Ramus palmaris superficialis|Superficial palmar branch|2
+الفرع الرسغي الراحي|Ramus carpalis palmaris|Palmar carpal branch|2
+الفرع الرسغي الظهري|Ramus carpalis dorsalis|Dorsal carpal branch|2
+الشريان الرئيسي للإبهام|Arteria princeps pollicis|Princeps pollicis artery|2
+الشريان الكعبري للسبابة|Arteria radialis indicis|Radialis indicis artery|2
+الوريد المرفقي الناصف|Vena mediana cubiti|Median cubital vein|2
+الوريد الساعدي الناصف|Vena mediana antebrachii|Median antebrachial vein|2
+النزح|Drainagium|Drainage|2
+الجذع اللمفاوي تحت الترقوي|Truncus lymphaticus subclavius|Subclavian lymphatic trunk|2
+القناة الصدرية|Ductus thoracicus|Thoracic duct|2
+الجيوب الحليبية|Sinus lactiferi|Lactiferous sinuses|2
+خط العرف الثديي الجنيني|Linea lactea|Embryonic mammary ridge line|2
+الفسحة الوربية الثلاثة|Spatium intercostale tertium|Third intercostal space|2
+اللعوة|Areola mammae|Areola|2
+العقد فوق الحجاب الحاجز|Nodi lymphoidei supradiaphragmatici|Supradiaphragmatic lymph nodes|2
+رباط أخرمي ترقوي|Ligamentum acromioclaviculare|Acromioclavicular ligament|2
+رباط غرابي ترقوي|Ligamentum coracoclaviculare|Coracoclavicular ligament|2
+رباط غرابي أخرمي|Ligamentum coracoacromiale|Coracoacromial ligament|2
+مفصل حقاني عضدي|Articulatio humeri|Glenohumeral joint|2
+شفا حقاني|Labrum glenoidale|Glenoid labrum|2
+غشاء زلالي|Membrana synovialis|Synovial membrane|2
+المفصل الكعبري الزندي البعيد|Articulatio radioulnaris distalis|Distal radioulnar joint|2
+المفاصل السنعية السلامية وبين السلامية|Articulationes metacarpophalangeae et interphalangeae|Metacarpophalangeal and interphalangeal joints|2`.split("\n").map(l=>l.split("|"));
 }catch(__e){__lerr(__e)}
 try{var LN=["العربي","اللاتيني","الإنجليزي"],DAY=864e5,IV=[0,1,2,4,7,14];
 }catch(__e){__lerr(__e)}
@@ -921,7 +1131,7 @@ try{var rg=t=>+t[3]||1;
 }catch(__e){__lerr(__e)}
 try{var all=()=>BASE.concat(S.extra);
 }catch(__e){__lerr(__e)}
-try{var terms=()=>all().filter(t=>(!S.f.r||rg(t)==S.f.r)&&(!S.f.c||cat(t)==S.f.c));
+try{var terms=()=>all().filter(t=>(!(S.f.rs&&S.f.rs.length)||S.f.rs.includes(rg(t)))&&(!S.f.c||cat(t)==S.f.c));
 }catch(__e){__lerr(__e)}
 try{var key=t=>t[2].toLowerCase();
 }catch(__e){__lerr(__e)}
@@ -1014,7 +1224,7 @@ try{$("rst").onclick=()=>{if(confirm("متأكد؟ رح يتمسح كل التق
 function remind(){const now=new Date(),[h,m]=S.set.tm.split(":").map(Number);
  if(S.ln!==today()&&(now.getHours()>h||(now.getHours()===h&&now.getMinutes()>=m))){S.ln=today();save();$("nbanner").classList.remove("hide");
   try{if(Notification.permission==="granted")new Notification("مصطلحات التشريح",{body:"اليوم: "+quota()+" كلمة جديدة و"+dueList().length+" للمراجعة"})}catch(e){}}}
-try{[["reg",REGS,"r"],["cat",CATS,"c"]].forEach(([id,L,k])=>{const s=$(id);L.forEach((n,i)=>s.add(new Option(n,i)));s.value=S.f[k];s.onchange=()=>{S.f[k]=+s.value;save();home()}});
+try{[["cat",CATS,"c"]].forEach(([id,L,k])=>{const s=$(id);L.forEach((n,i)=>s.add(new Option(n,i)));s.value=S.f[k];s.onchange=()=>{S.f[k]=+s.value;save();home()}});try{const rs=$("reg");rs.style.display="none";S.f.rs=S.f.rs||(S.f.r?[S.f.r]:[]);const w=document.createElement("div");w.className="rchips";rs.parentNode.insertBefore(w,rs);w.innerHTML="<div class=\"rh\">الأقسام (اختر أكثر من قسم · بدون اختيار = الكل)</div>";REGS.slice(1).forEach((n,i)=>{const b=document.createElement("button");b.type="button";b.textContent=n;b.className="rc"+(S.f.rs.includes(i+1)?" on":"");b.onclick=()=>{const a=S.f.rs,k=i+1;a.includes(k)?a.splice(a.indexOf(k),1):a.push(k);b.classList.toggle("on");save();home()};w.appendChild(b)})}catch(e){}
 }catch(__e){__lerr(__e)}
 try{theme();
 }catch(__e){__lerr(__e)}try{home();
@@ -2187,6 +2397,99 @@ function hlecDraw(){const c=$("hlc");c.innerHTML="";[{id:"",n:"كل المحاض
 try{hlecDraw();
 }catch(__e){__lerr(__e)}try{hhome();
 }catch(__e){__lerr(__e)}
+/* الجلستان 4 و5 – النسيج الضام والنسج الدعامية */
+try{var HIMG45={"ao": ["img42.jpg", "img43.jpg", "img44.jpg", "img45.jpg", "img46.jpg"], "tn": ["img47.jpg", "img48.jpg", "img49.jpg", "img50.jpg"], "cr": ["img51.jpg", "img52.jpg", "img53.jpg", "img54.jpg"], "sd": ["img55.jpg", "img56.jpg", "img57.jpg", "img58.jpg", "img59.jpg"], "cb": ["img60.jpg", "img61.jpg", "img62.jpg", "img63.jpg", "img64.jpg"], "lv": ["img65.jpg", "img66.jpg", "img67.jpg", "img68.jpg", "img69.jpg", "img70.jpg"], "ad": ["img71.jpg", "img72.jpg"], "uc": ["img73.jpg", "img74.jpg", "img75.jpg", "img76.jpg", "img77.jpg"], "hc": ["img78.jpg", "img79.jpg", "img80.jpg", "img81.jpg"], "ec": ["img82.jpg", "img83.jpg", "img84.jpg", "img85.jpg", "img86.jpg"], "fc": ["img87.jpg", "img88.jpg", "img89.jpg", "img90.jpg", "img91.jpg", "img92.jpg"], "bt": ["img93.jpg", "img94.jpg", "img95.jpg", "img96.jpg", "img97.jpg", "img98.jpg", "img99.jpg"], "bg": ["img100.jpg", "img101.jpg", "img102.jpg", "img103.jpg", "img104.jpg"], "bsp": ["img105.jpg", "img106.jpg", "img107.jpg", "img108.jpg", "img109.jpg", "img110.jpg"], "eo": ["img111.jpg", "img112.jpg", "img113.jpg", "img114.jpg"]};Object.assign(HIMG,HIMG45);
+}catch(__e){__lerr(__e)}
+try{var HO45=[["ao", "الأبهر (ضام كثيف مرن)"], ["tn", "الوتر العضلي"], ["cr", "القرنية (نسيج ضام)"], ["sd", "الجلد (نسيج ضام)"], ["cb", "الجسم الهدبي"], ["lv", "الكبد (ضام شبكي)"], ["ad", "النسيج الشحمي"], ["uc", "الحبل السري"], ["hc", "الغضروف الزجاجي"], ["ec", "الغضروف المرن"], ["fc", "الغضروف الليفي"], ["bt", "العظم الكثيف – مقطع عرضي"], ["bg", "العظم الكثيف – مقطع طولي"], ["bsp", "العظم الإسفنجي"], ["eo", "التعظم الغضروفي"]];HO45.forEach(x=>HO.push(x));
+var ORD2=ORD.concat(HO45.map(x=>x[0]));HO.sort((a,b)=>ORD2.indexOf(a[0])-ORD2.indexOf(b[0]));
+var hs2=$("ho"),hc2=(S.hf&&S.hf.o)||"";hs2.innerHTML="";hs2.add(new Option("كل المحضرات",""));HO.forEach(([k,n])=>hs2.add(new Option(n,k)));hs2.value=hc2;
+}catch(__e){__lerr(__e)}
+try{Object.assign(HEXP,{"ao": "الأبهر: نسيج ضام كثيف مرن، ألياف مرنة متعرجة بوضوح، مع ألياف عضلة ملساء وكولاجينية وأوعية مغذية.", "tn": "الوتر العضلي: نسيج ضام كثيف منتظم وحيد الاتجاه، حزم كولاجينية متوازية وبينها نوى الأرومات الليفية.", "cr": "القرنية: نسيج ضام كثيف منتظم ثنائي الاتجاه، وظهارة حرشفية مطبقة غير متقرنة في الوجه الأمامي وحرشفية بسيطة في الخلفي.", "sd": "الجلد: بشرة حرشفية مطبقة متقرنة حليمية، أدمة سطحية من ضام رخو، وأدمة عميقة من ضام كثيف غير منتظم.", "cb": "الجسم الهدبي ومشيمية العين: نسيج ضام رخو صباغي، خلايا ميلانية كثيفة سوداء وألياف قليلة.", "lv": "الكبد: نسيج ضام رخو شبكي، ألياف شبكية سوداء بتلوين نترات الفضة، يشبه الشبكة (وكذلك العقدة اللمفية والطحال).", "ad": "النسيج الشحمي: خلايا لمعة بيضاء، قطيرة شحمية تملأ الخلية ونواة طرفية كالخاتم ذي الفص.", "uc": "الحبل السري: نسيج ضام مخاطي جنيني (هلام وارطون) فيه ألياف كولاجينية رقيقة وأرومات ليفية وخلايا متوسطية.", "hc": "الغضروف الزجاجي: سمحاق، عدة خلايا غضروفية في الجوبة، والألياف الكولاجينية لا تُرى لتطابق قرينة انكسارها مع المادة الأساسية.", "ec": "الغضروف المرن: سمحاق، خليتان ضمن الجوبة، وألياف مرنة ظاهرة.", "fc": "الغضروف الليفي: ألياف كولاجينية وخلية غضروفية وحيدة منكمشة ضمن جوبتها.", "bt": "العظم الكثيف (عرضي): أجهزة هافرس (قناة دائرية وصفائح متحدة المركز) وأقنية فولكمان على شكل شقوق.", "bg": "العظم الكثيف (طولي): هافرس على شكل شقوق وفولكمان على شكل دوائر، مع جوبات وسمحاق ونقي عظم.", "bsp": "العظم الإسفنجي: ترابيق (لويحات) متشابكة تحصر فراغات فيها نقي العظم، وعلى حوافها بانيات وهادمات العظم.", "eo": "التعظم الغضروفي: ست مناطق: الراحة، التكاثر، النضج، الغضروف المتضخم، الغضروف المتكلس، ثم التعظم."});Object.assign(HSRC,{"ao": "ملف النسج – الجلسة الرابعة: النسيج الضام", "tn": "ملف النسج – الجلسة الرابعة: النسيج الضام", "cr": "ملف النسج – الجلسة الرابعة: النسيج الضام", "sd": "ملف النسج – الجلسة الرابعة: النسيج الضام", "cb": "ملف النسج – الجلسة الرابعة: النسيج الضام", "lv": "ملف النسج – الجلسة الرابعة: النسيج الضام", "ad": "ملف النسج – الجلسة الرابعة: النسيج الضام", "uc": "ملف النسج – الجلسة الرابعة: النسيج الضام", "hc": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)", "ec": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)", "fc": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)", "bt": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)", "bg": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)", "bsp": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)", "eo": "ملف النسج – الجلسة الخامسة: النسج الدعامية (الغضاريف والعظم)"});
+}catch(__e){__lerr(__e)}
+try{var HQ4=`ao|F|مقطع في الأبهر: نسيج ضام كثيف ____ يأخذ مظهراً متعرجاً واضحاً.|مرن
+ao|F|مقطع في الأبهر: نشاهد ألياف ____ متعرجة.|مرنة
+ao|F|مقطع في الأبهر: نشاهد ألياف مرنة وألياف عضلة ملساء وألياف ____.|كولاجينية
+ao|M|ما نوع النسيج الضام في الأبهر؟|كثيف مرن|كثيف منتظم وحيد الاتجاه|كثيف غير منتظم|رخو شبكي
+ao|M|ما الذي يعطي الأبهر مظهره المتعرج؟|الألياف المرنة|الألياف الشبكية|الخلايا الشحمية|الخلايا الصباغية
+tn|F|مقطع في الوتر العضلي: نسيج ضام كثيف ____ وحيد الاتجاه.|منتظم
+tn|F|مقطع في الوتر العضلي: نشاهد ألياف ____ وخلايا وترية.|كولاجينية
+tn|F|مقطع في الوتر العضلي: نشاهد نوى الأرومات ____ بين حزم الألياف الكولاجينية.|الليفية
+tn|M|ما نوع النسيج الضام في الوتر العضلي؟|كثيف منتظم وحيد الاتجاه|كثيف منتظم ثنائي الاتجاه|كثيف غير منتظم|كثيف مرن
+tn|M|ما الذي تتوضع بينه نوى الأرومات الليفية في الوتر؟|حزم الألياف الكولاجينية|عنيبات مصلية|الألياف الشبكية|القطيرات الشحمية
+cr|F|مقطع في القرنية: نسيج ضام كثيف منتظم ____ الاتجاه.|ثنائي
+cr|F|مقطع في القرنية: في الوجه الأمامي ظهارة حرشفية مطبقة غير ____.|متقرنة
+cr|F|مقطع في القرنية: في الوجه الخلفي ظهارة حرشفية ____.|بسيطة
+cr|M|ما نوع النسيج الضام في القرنية؟|كثيف منتظم ثنائي الاتجاه|كثيف منتظم وحيد الاتجاه|كثيف غير منتظم|رخو شبكي
+cr|M|ما نوع الظهارة في الوجه الأمامي للقرنية؟|حرشفية مطبقة غير متقرنة|حرشفية مطبقة متقرنة|مكعبة بسيطة|عمودية مطبقة كاذبة
+sd|F|مقطع في الجلد: نشاهد نسيجاً ضاماً ____ في الأدمة السطحية.|رخواً
+sd|F|مقطع في الجلد: نسيج ضام كثيف ليفي أبيض ____ منتظم في الأدمة العميقة.|غير
+sd|F|مقطع في الجلد: ظهارة حرشفية مطبقة متقرنة و____.|حليمية
+sd|M|ما نوع النسيج الضام في الأدمة العميقة للجلد؟|كثيف غير منتظم|كثيف منتظم وحيد الاتجاه|رخو شبكي|كثيف مرن
+sd|M|ما نوع النسيج الضام في الأدمة السطحية؟|رخو|كثيف غير منتظم|مرن|شحمي
+sd|M|أي من التالية من طبقات بشرة الجلد؟|الحبيبية|الشبكية|الوترية|الغضروفية
+cb|F|مقطع في الجسم الهدبي: نسيج ضام رخو ____.|صباغي
+cb|F|في الجسم الهدبي ومشيمية العين نشاهد الخلايا ____ الكثيفة.|الميلانية
+cb|M|ما نوع النسيج الضام في الجسم الهدبي ومشيمية العين؟|رخو صباغي|رخو شبكي|كثيف مرن|مخاطي جنيني
+cb|M|ما الذي يعطي اللون الأسود المميز للنسيج الضام الصباغي؟|الخلايا الميلانية|الألياف الشبكية|القطيرات الشحمية|الألياف المرنة
+lv|F|مقطع في الكبد: نسيج ضام رخو ____.|شبكي
+lv|F|مقطع في الكبد: ألياف ____ تتلون بالأسود.|شبكية
+lv|F|يكون تمييز اللون الأسود بسبب تلوين نترات ____.|الفضة
+lv|M|ما نوع النسيج الضام في الكبد؟|رخو شبكي|رخو شحمي|كثيف مرن|رخو صباغي
+lv|M|في أي من التالية نشاهد نسيجاً ضاماً رخواً شبكياً؟|الكبد والعقدة اللمفية والطحال|الأبهر|الوتر العضلي|الحبل السري
+ad|F|في النسيج الشحمي: القطيرة الشحمية تملأ معظم حجم الخلية التي تأخذ شكل الخاتم ذي ____.|الفص
+ad|F|الخلايا الشحمية لمعة بيضاء ونواتها ____.|طرفية
+ad|M|ما شكل الخلية الشحمية في المقطع؟|خاتم ذو فص|نجمية متفرعة|مغزلية|مكعبة
+ad|M|أين تتوضع نواة الخلية الشحمية؟|طرفية|مركزية|قاعدية عصوية|غير موجودة
+uc|F|في الحبل السري: نسيج ضام ____ جنيني (هلام وارطون).|مخاطي
+uc|F|مقطع في الحبل السري: ألياف كولاجينية رقيقة مع أرومات ليفية وخلايا ____.|متوسطية
+uc|M|ما اسم النسيج الضام المخاطي في الحبل السري؟|هلام وارطون|هلام بومان|غراء جيانوزي|طبق مخطط
+uc|M|ما نوع النسيج الضام في الحبل السري؟|مخاطي جنيني|رخو شبكي|كثيف مرن|شحمي`,HQ5=`hc|F|مقطع في غضروف زجاجي: نشاهد ____ والجوبة تحوي عدة خلايا غضروفية.|سمحاق
+hc|F|في الغضروف الزجاجي لا نشاهد الألياف ____ لأن قرينة انكسارها مطابقة لقرينة المادة الأساسية.|كولاجينية
+hc|F|في الغضروف الزجاجي قرينة انكسار الألياف ____ لقرينة انكسار المادة الأساسية.|مطابقة
+hc|M|لماذا لا نشاهد الألياف الكولاجينية في الغضروف الزجاجي؟|قرينة انكسارها مطابقة لقرينة المادة الأساسية|لأنها غير موجودة|لأنها شبكية|لأنها تتلون بالأسود
+hc|M|كم خلية غضروفية تحوي الجوبة في الغضروف الزجاجي؟|عدة خلايا|خلية وحيدة منكمشة|لا شيء|خلية مرنة فقط
+ec|F|مقطع في غضروف مرن: نشاهد سمحاقاً وألياف ____.|مرنة
+ec|F|في الغضروف المرن نشاهد ____ ضمن الجوبة الواحدة.|خليتين
+ec|M|أي نوع من الغضاريف يحوي ألياف مرنة؟|المرن|الزجاجي|الليفي|لا يوجد
+ec|M|ما الذي نشاهده في الغضروف المرن؟|سمحاق وخليتان ضمن الجوبة وألياف مرنة|ألياف كولاجينية وخلية وحيدة منكمشة|عدة خلايا ولا ألياف مرئية|أقنية هافرس
+fc|F|مقطع في غضروف ليفي: نشاهد ألياف ____.|كولاجينية
+fc|F|مقطع في غضروف ليفي: خلية غضروفية ____ منكمشة ضمن جوبتها.|وحيدة
+fc|M|أي نوع من الغضاريف يفتقد السمحاق؟|الليفي|الزجاجي|المرن|كلها لها سمحاق
+fc|M|ما الذي يميز الغضروف الليفي؟|ألياف كولاجينية وخلية وحيدة منكمشة ضمن جوبتها|ألياف مرنة وخليتان ضمن الجوبة|عدة خلايا ضمن الجوبة بلا ألياف مرئية|أقنية هافرس
+bt|F|مقطع عرضي في العظم الكثيف: أجهزة ____ تتكون من قناة دائرية يحيط بها صفيحات متحدة المركز.|هافرس
+bt|F|مقطع عرضي في العظم الكثيف: أقنية فولكمان على شكل ____.|شقوق
+bt|F|قناة هافرس دائرية الشكل يحيط بها صفيحات دائرية متحدة ____.|المركز
+bt|F|الخلايا العظمية تتوضع ضمن ____ بشكل منتظم حول قناة هافرس.|جوباتها
+bt|M|كيف تبدو أقنية هافرس في المقطع العرضي؟|دوائر|شقوق|خطوط متعرجة|لا تظهر
+bt|M|ما وحدة بناء العظم الكثيف؟|الأوستيون (جهاز هافرس)|الترابيق|الجريب|العنيبة
+bt|M|ما الذي تصله أقنية فولكمان؟|السمحاق الخارجي بالسمحاق الداخلي|الغضروف بالعظم|الأوستيونات بالترابيق|الخلايا العظمية بالنقي
+bt|M|عندما نرى شيئاً يشبه جذع الشجرة المحضر، فهو؟|عظم كثيف|عظم إسفنجي|غضروف زجاجي|غضروف ليفي
+bg|F|مقطع طولي في العظم الكثيف: قنوات هافرس على شكل ____.|شقوق
+bg|F|مقطع طولي في العظم الكثيف: قنوات فولكمان على شكل ____.|دوائر
+bg|F|مقطع طولي في العظم الكثيف: نشاهد سمحاقاً عظمياً و____ عظم.|نقي
+bg|M|كيف تظهر أقنية فولكمان في المقطع الطولي؟|دوائر|شقوق|لويحات|لا تظهر
+bg|M|ما الفرق بين المقطعين العرضي والطولي في العظم الكثيف؟|هافرس شقوق في الطولي ودوائر في العرضي|هافرس دوائر في الطولي وشقوق في العرضي|لا فرق|فولكمان دوائر في العرضي
+bsp|F|العظم الإسفنجي: بناء بسيط مكون من عوارض أو ____ عظمية.|لويحات
+bsp|F|الترابيق المتشابكة تحصر بينها فراغات تحوي ____ العظم.|نقي
+bsp|F|على حواف اللويحات العظمية نشاهد الخلايا بانية العظم و____ العظم.|هادمة
+bsp|M|ما الذي تحويه الفراغات بين الترابيق في العظم الإسفنجي؟|نقي العظم|أقنية هافرس|الغراء|ألياف مرنة
+bsp|M|كيف تبدو الصفائح العظمية في العظم الإسفنجي؟|غير واضحة|واضحة ومتحدة المركز|مرتبة حول أقنية هافرس|مرنة
+bsp|M|أين تتوضع الخلايا العظمية في اللويحات؟|ضمن جوبات (منكمشة)|داخل أقنية هافرس|في النقي|خارج العظم
+eo|F|التعظم الغضروفي: استعاضة النموذج ____ بالعظم.|الغضروفي
+eo|F|أول منطقة في التعظم الغضروفي هي منطقة ____.|الراحة
+eo|F|المنطقة التي تلي منطقة الراحة هي منطقة ____.|التكاثر
+eo|M|ما المنطقة الأخيرة (السادسة) في التعظم الغضروفي؟|منطقة التعظم|منطقة الراحة|منطقة النضج|منطقة التكاثر
+eo|M|ما المنطقة التي تسبق منطقة التعظم مباشرة؟|الغضروف المتكلس|الغضروف المتضخم|النضج|التكاثر
+eo|M|كم عدد المناطق التي نراها في مقطع التعظم الغضروفي؟|ست|أربع|ثلاث|ثمان`;
+HQ4.split("\n").forEach((l,i)=>{const p=l.split("|");hq.push({id:"s4q"+i,o:p[0],t:p[1],q:p[2],a:p[3],d:p.slice(4)})});
+HQ5.split("\n").forEach((l,i)=>{const p=l.split("|");hq.push({id:"s5q"+i,o:p[0],t:p[1],q:p[2],a:p[3],d:p.slice(4)})});
+}catch(__e){__lerr(__e)}
+try{HO45.forEach(([k,n])=>hq.push({id:"i"+k,o:k,t:"I",q:"أي محضر هذا؟",a:n,d:shuf(HO.filter(x=>x[0]!==k).map(x=>x[1])).slice(0,3)}));
+}catch(__e){__lerr(__e)}
+try{var WTXT45={"ao": "مقطع في النسيج الضام الكثيف المرن الموجود في الطبقة الوسطى للأبهر، كما نشاهد ألياف مرنة.", "tn": "وتر عضلي: مقطع في وتر عضلة، نشاهد نسيجاً ضاماً كثيفاً ليفياً أبيض منتظماً وحيد الاتجاه (ألياف كولاجينية وخلايا وترية).", "cr": "مقطع في القرنية نشاهد فيه: في الوجه الخلفي نسيجاً ظهارياً حرشفياً بسيطاً، وفي الوجه الأمامي نسيجاً ظهارياً حرشفياً مطبقاً غير متقرن وغير حليمي، ونسيجاً ضاماً كثيفاً ليفياً أبيض ثنائي الاتجاه.", "sd": "مقطع في جلد، نشاهد نسيجاً ظهارياً حرشفياً مطبقاً حليمياً متقرناً (الطبقات: قاعدية، شائكة، حبيبية، شفافة، متقرنة)، ونسيجاً ضاماً رخواً في الأدمة السطحية، ونسيجاً ضاماً كثيفاً ليفياً أبيض غير منتظم في الأدمة العميقة.", "cb": "مقطع في النسيج الضام الرخو الصباغي الموجود في الجسم الهدبي ومشيمية العين (وهو عبارة عن الخلايا الميلانية الكثيفة التي تأخذ لوناً أسود مميزاً للنسيج الضام الرخو الصباغي قليل الألياف).", "lv": "مقطع في النسيج الضام الرخو الشبكي الموجود في (الكبد – العقدة اللمفية – الطحال) حيث تبدو الألياف الشبكية كألياف سوداء متشابكة، ويكون تمييز اللون الأسود بسبب تلوين نترات الفضة.", "ad": "مقطع في نسيج ضام شحمي، نشاهد القطيرة الشحمية تملأ معظم حجم الخلية التي تأخذ شكل الخاتم ذي الفص.", "uc": "مقطع في النسيج الضام المخاطي الجنيني بالحبل السري (هلام وارطون) يتألف من ألياف كولاجينية رقيقة مع أرومات ليفية وخلايا متوسطية (نوى مغزلية ومتطاولة).", "hc": "غضروف زجاجي: مقطع في غضروف زجاجي، نشاهد سمحاقاً، وخلايا غضروفية ضمن جوبات، وأليافاً كولاجينية لا تشاهد لأن قرينة انكسارها مساوية لقرينة انكسار المادة الأساسية.", "ec": "غضروف مرن: مقطع في غضروف مرن، نشاهد سمحاقاً، وخلايا غضروفية ضمن جوبات، وأليافاً مرنة.", "fc": "غضروف ليفي: مقطع في غضروف ليفي، نشاهد أليافاً كولاجينية، وخلايا غضروفية وحيدة منكمشة ضمن جوباتها.", "bt": "مقطع عرضي في العظم الكثيف يظهر فيه: أجهزة هافرس التي تتكون من قناة هافرس دائرية الشكل يحيط بها صفيحات دائرية متحدة المركز، وأيضاً خلايا عظمية متوضعة ضمن جوباتها بشكل منتظم حول قناة هافرس. أقنية فولكمان على شكل شقوق.", "bg": "مقطع طولي في العظم الكثيف يظهر فيه: قنوات هافرس على شكل شقوق وقنوات فولكمان على شكل دوائر. جوبات لتوضع الخلايا العظمية. سمحاق عظمي ونقي عظم.", "bsp": "مقطع في العظم الإسفنجي يظهر فيه: مجموعة من الترابيق (اللويحات العظمية) المتشابكة تحصر بينها فراغات تحوي نقي العظم، وضمن هذه اللويحات نرى الخلايا العظمية ضمن جوباتها (منكمشة). على حواف اللويحات العظمية ممكن مشاهدة الخلايا بانية العظم وهادمة العظم.", "eo": "مقطع في التعظم الغضروفي يظهر فيه: 1- منطقة الراحة، 2- منطقة التكاثر، 3- منطقة النضج، 4- منطقة الغضروف المتضخم، 5- منطقة الغضروف المتكلس، 6- منطقة التعظم."},WKW45={"ao": [["كثيف"], ["مرن"], ["الوسطى", "وسطى"], ["أبهر", "ابهر"]], "tn": [["كثيف"], ["منتظم"], ["وحيد"], ["كولاجين"], ["وتر"]], "cr": [["حرشفي"], ["بسيط"], ["مطبق"], ["غير متقرن"], ["كثيف"], ["ثنائي"]], "sd": [["حرشفي"], ["مطبق"], ["متقرن"], ["رخو"], ["السطحية", "سطحي"], ["كثيف"], ["غير منتظم"], ["العميقة", "عميق"]], "cb": [["رخو"], ["صباغي"], ["ميلاني"], ["أسود", "اسود"], ["هدبي"]], "lv": [["رخو"], ["شبكي"], ["سود"], ["نترات الفضة", "الفضة"]], "ad": [["شحمي"], ["قطيرة", "قطير"], ["خاتم"], ["فص"]], "uc": [["مخاطي"], ["جنيني"], ["وارطون"], ["كولاجين"], ["أرومات", "ارومات", "ارومة", "أرومة"], ["متوسطي"]], "hc": [["زجاجي"], ["سمحاق"], ["جوب"], ["غضروفي"], ["كولاجين"], ["قرينة"], ["انكسار"]], "ec": [["مرن"], ["سمحاق"], ["جوب"], ["غضروفي"], ["ألياف مرنة", "اليافا مرنة", "ياف مرن"]], "fc": [["ليفي"], ["كولاجين"], ["غضروفي"], ["وحيدة"], ["منكمش"], ["جوب"]], "bt": [["عرضي"], ["هافرس"], ["دائري"], ["متحدة"], ["عظمية"], ["جوب"], ["فولكمان"], ["شقوق", "شق"]], "bg": [["طولي"], ["هافرس"], ["شقوق", "شق"], ["فولكمان"], ["دوائر", "دائري"], ["جوب"], ["سمحاق"], ["نقي"]], "bsp": [["ترابيق", "لويحات"], ["متشابك"], ["فراغات"], ["نقي"], ["عظمية"], ["جوب"], ["بانية"], ["هادمة"]], "eo": [["الراحة", "راحة"], ["التكاثر", "تكاثر"], ["النضج", "نضج"], ["المتضخم", "متضخم"], ["المتكلس", "متكلس"], ["التعظم", "تعظم"]]};HO45.forEach(([k])=>hq.push({id:"w"+k,o:k,t:"W",q:"اكتب الكتابة الامتحانية لهذا المحضر كاملة (كما تكتبها في الامتحان)",a:WTXT45[k],d:[],kw:WKW45[k]}));
+}catch(__e){__lerr(__e)}
+try{HLEC.push({id:"j4",n:"الجلسة الرابعة – النسيج الضام",o:["ao", "tn", "cr", "sd", "cb", "lv", "ad", "uc"]});HLEC.push({id:"j5",n:"الجلسة الخامسة – الغضاريف والعظم",o:["hc", "ec", "fc", "bt", "bg", "bsp", "eo"]});hlecDraw();hhome();
+}catch(__e){__lerr(__e)}
 try{$("hall").onclick=()=>{const L=shuf(hl().slice());if(!L.length)return;hQ=L.map(x=>({x,tries:0}));hst={k:0,w:0};window.hmode=1;$("quit").onclick=()=>{save();show("hist")};show("sess");hnext()};
 }catch(__e){__lerr(__e)}
 
@@ -2906,7 +3209,217 @@ try{$("t6").onclick=()=>show("notes");
 الشريان الشظوي|Arteria fibularis|Fibular artery|3
 الفرع المنعطف للشظية|Arteria circumflexa fibulae|Circumflex fibular artery|3
 الوريد المأبضي|Vena poplitea|Popliteal vein|3
-الوريد الفخذي|Vena femoralis|Femoral vein|3`;
+الوريد الفخذي|Vena femoralis|Femoral vein|3
+الناتئ|Processus|Process|2
+الحدبات|Tuberositates|Tuberosities|2
+الأحدوبة|Tuberositas|Tuberosity|2
+الحديبة|Tuberculum|Tubercle|2
+الحدبة|Eminentia / Tuber|Eminence / Tuber|2
+اللقمة|Condylus|Condyle|2
+اللقيمة|Epicondylus|Epicondyle|2
+الشوكة|Spina|Spine|2
+الثلمة|Incisura|Notch|2
+الثلم|Sulcus|Groove / Sulcus|2
+الحفرة|Fossa|Fossa|2
+العرف|Crista|Crest|2
+الثقبة|Foramen|Foramen|2
+الحافة|Margo|Margin / Border|2
+الزاوية|Angulus|Angle|2
+الخط|Linea|Line|2
+انطباع الرباط الضلعي الترقوي|Impressio ligamenti costoclavicularis|Costoclavicular ligament impression|2
+ثلم العضلة تحت الترقوة|Sulcus musculi subclavii|Subclavian muscle groove|2
+الحديبة المخروطية|Tuberculum conoideum|Conoid tubercle|2
+خط شبه المنحرف|Linea trapezoidea|Trapezoid line|2
+العظم الكتفي|Scapula|Scapula|2
+الأخرم|Acromion|Acromion|2
+الناتئ الغرابي|Processus coracoideus|Coracoid process|2
+الثلمة الكتفية|Incisura scapulae|Suprascapular notch|2
+العصب فوق الكتفي|Nervus suprascapularis|Suprascapular nerve|2
+الناتئ الأخرمي|Processus acromialis|Acromial process|2
+الحفرة فوق الشوكة|Fossa supraspinata|Supraspinous fossa|2
+الحفرة تحت الشوكة|Fossa infraspinata|Infraspinous fossa|2
+الثلمة الشوكية الحقانية|Incisura spinoglenoidalis|Spinoglenoid notch|2
+الجوف الحقاني|Cavitas glenoidalis|Glenoid cavity|2
+الحديبة فوق الحقانية|Tuberculum supraglenoidale|Supraglenoid tubercle|2
+الحديبة تحت الحقانية|Tuberculum infraglenoidale|Infraglenoid tubercle|2
+العضد|Humerus|Humerus|2
+رأس العضد|Caput humeri|Head of humerus|2
+العنق التشريحي|Collum anatomicum|Anatomical neck|2
+العنق الجراحي|Collum chirurgicum|Surgical neck|2
+الحديبة الكبيرة|Tuberculum majus|Greater tubercle|2
+الحديبة الصغيرة|Tuberculum minus|Lesser tubercle|2
+عرف الحديبة الكبيرة|Crista tuberculi majoris|Crest of greater tubercle|2
+عرف الحديبة الصغيرة|Crista tuberculi minoris|Crest of lesser tubercle|2
+الثلم بين الحديبتين|Sulcus intertubercularis|Intertubercular groove|2
+الرؤيس|Capitulum|Capitulum|2
+الأحدوبة الدالية|Tuberositas deltoidea|Deltoid tuberosity|2
+اللقمة الوحشية|Condylus lateralis|Lateral condyle|2
+اللقمة الإنسية|Condylus medialis|Medial condyle|2
+البكرة|Trochlea|Trochlea|2
+اللقيمة الوحشية|Epicondylus lateralis|Lateral epicondyle|2
+اللقيمة الإنسية|Epicondylus medialis|Medial epicondyle|2
+العضلات القابضة للساعد|Musculi flexores antebrachii|Forearm flexor muscles|2
+العضلات الباسطة للساعد|Musculi extensores antebrachii|Forearm extensor muscles|2
+الحفرة الكعبرية|Fossa radialis|Radial fossa|2
+الحفرة المنقارية|Fossa coronoidea|Coronoid fossa|2
+الحفرة الزجية|Fossa olecrani|Olecranon fossa|2
+الناتئ الزجي|Olecranon|Olecranon process|2
+الكعبرة|Radius|Radius|2
+عظم زورقي|Os scaphoideum|Scaphoid bone|2
+عظم هلالي|Os lunatum|Lunate bone|2
+الثلمة الكعبرية|Incisura radialis|Radial notch|2
+عنق الكعبرة|Collum radii|Neck of radius|2
+الأحدوبة الكعبرية|Tuberositas radii|Radial tuberosity|2
+العرف الكاب|Crista musculi supinatoris|Supinator crest|2
+الغشاء بين العظمين|Membrana interossea antebrachii|Interosseous membrane|2
+الثلمة الزندية|Incisura ulnaris|Ulnar notch|2
+الحديبة الظهرية|Tuberculum dorsale|Dorsal tubercle|2
+الزند|Ulna|Ulna|2
+المفصل الكعبري الزندي|Articulatio radioulnaris|Radioulnar joint|2
+العظم المثلثي|Os triquetrum|Triquetral bone|2
+الثلمة البكرية|Incisura trochlearis|Trochlear notch|2
+الأحدوبة الزندية|Tuberositas ulnae|Ulnar tuberosity|2
+الحفرة الاستلقائية|Fossa musculi supinatoris|Supinator fossa|2
+الرسغ|Carpus|Carpus|2
+الأمشاط|Ossa metacarpi|Metacarpals|2
+السلاميات|Phalanges|Phalanges|2
+الإبهام|Pollex|Thumb|2
+السبابة|Index|Index finger|2
+الخنصر|Digitus minimus|Little finger|2
+الوسطى|Digitus medius|Middle finger|2
+البنصر|Digitus anularis|Ring finger|2
+عظام الرسغ|Ossa carpi|Carpal bones|2
+قيد القابضات|Retinaculum musculorum|Flexor retinaculum flexorum|2
+الحمصي|Os pisiforme|Pisiform|2
+المربعي|Os trapezium|Trapezium|2
+المنحرفي|Os trapezoideum|Trapezoid|2
+الكبير|Os capitatum|Capitate|2
+الكلابي|Os hamatum|Hamate|2
+الشص الكلابي|Hamulus ossis hamati|Hook of hamate|2
+السلامى القريبة|Phalanx proximalis|Proximal phalanx|2
+السلامى البعيدة|Phalanx distalis|Distal phalanx|2
+السلامى الوسطى|Phalanx media|Middle phalanx|2
+العظام السمسمانية|Ossa sesamoidea|Sesamoid bones|2
+تحت الترقوة|Musculus subclavius|Subclavius|2
+المنشارية الأمامية|Musculus serratus anterior|Serratus anterior|2
+رافعة الكتف|Musculus levator scapulae|Levator scapulae|2
+المعينية الصغيرة|Musculus rhomboideus minor|Rhomboid minor|2
+المعينية الكبيرة|Musculus rhomboideus major|Rhomboid major|2
+باسطة الإصبع الصغرى|Musculus extensor digiti minimi|Extensor digiti minimi|2
+القص|Sternum|Sternum|2
+غضاريف الأضلاع|Cartilagines costales|Costal cartilages|2
+سفاق العضلة المائلة البطنية الخارجية|Aponeurosis musculi|Aponeurosis of external abdominal oblique muscle obliqui externi abdominis|2
+عصب صدري|Nervus pectoralis|Pectoral nerve|2
+اللفافة الترقوية الصدرية|Fascia clavipectoralis|Clavipectoral fascia|2
+العصب الصدري الطويل|Nervus thoracicus longus|Long thoracic nerve|2
+التجنح الكتفي|Scapula alata|Winged scapula|2
+فقرات قطنية|Vertebrae lumbales|Lumbar vertebrae|2
+عرف عجزي ناصف|Crista sacralis mediana|Median sacral crest|2
+العصب الكتفي الظهري|Nervus dorsalis scapulae|Dorsal scapular nerve|2
+العصب تحت الكتفي السفلي|Nervus subscapularis inferior|Lower subscapular nerve|2
+الفسحة المثلثة|Spatium axillare mediale|Triangular space|2
+الفسحة الرباعية|Spatium axillare laterale|Quadrangular space|2
+الحيز الإبطي السفلي|Intervallum humerotricipitale|Lower axillary space|2
+الشريان العميق العضدي|Arteria profunda brachii|Deep artery of arm|2
+مثلث الإصغاء|Trigonum auscultationis|Triangle of auscultation|2
+اللفافة|Fascia|Fascia|2
+اللفافة الصدرية|Fascia pectoralis|Pectoral fascia|2
+اللفافة الإبطية|Fascia axillaris|Axillary fascia|2
+حفرة الإبط|Axilla|Armpit|2
+الغشاء الضلعي الغرابي|Membrana costocoracoidea|Costocoracoid membrane|2
+الوريد الرأسي|Vena cephalica|Cephalic vein|2
+الشريان الصدري الأخرمي|Arteria thoracoacromialis|Thoracoacromial artery|2
+العصب الصدري الوحشي|Nervus pectoralis lateralis|Lateral pectoral nerve|2
+الرباط المعلق للإبط|Ligamentum suspensorium axillae|Suspensory ligament of axilla|2
+الحفرة الإبطية|Fossa axillaris|Axillary fossa|2
+اللفافة العضدية|Fascia brachii|Brachial fascia|2
+حافة الشفا الحقاني|Margo labri glenoidalis|Glenoid labrum margin|2
+لفافة ساعدية|Fascia antebrachii|Antebrachial fascia|2
+الحفرة المرفقية|Fossa cubitalis|Cubital fossa|2
+السفاق الراحي|Aponeurosis palmaris|Palmar aponeurosis|2
+قيد القابضات|Retinaculum musculorum flexorum|Flexor retinaculum|2
+نفق الرسغ|Canalis carpi|Carpal tunnel|2
+الأوتار|Tendines|Tendons|2
+السلامى القريبة للإبهام|Phalanx proximalis pollicis|Proximal phalanx of thumb|2
+القوس الليفية لقابضة الرسغ الزندية|Arcus tendineus musculi flexoris carpi ulnaris|Fibrous arch of flexor carpi ulnaris|2
+قيد الباسطات|Retinaculum musculorum extensorum|Extensor retinaculum|2
+منشقة المشرحين|Foveola radialis|Anatomical snuffbox|2
+ميزابة النبض|Sulcus radialis|Pulse groove|2
+الأغماد الزلالية للقابضات|Vaginae synoviales tendinum|Synovial sheaths of flexors|2
+الغمد الزندي|Vagina synovialis flexorum|Ulnar bursa communis musculorum|2
+الغمد الكعبري|Vagina synovialis tendinis longi|Radial bursa musculi flexoris pollicis|2
+عضلات الإصبع الصغرى|Musculi hypothenares|Hypothenar muscles|2
+الخرطوميات|Musculi lumbricales|Lumbricals|2
+مقابلة الخنصر|Musculus opponens digiti minimi|Opponens digiti minimi|2
+أوتار القابضة العميقة|Tendines musculi flexoris digitorum profundi|Flexor digitorum profundus tendons|2
+العضلات بين العظمية|Musculi interossei|Interosseous muscles|2
+العضلات بين العظمية الظهرية|Musculi interossei dorsales|Dorsal interosseous muscles|2
+تعصيب ودي|Innervatio sympathica|Sympathetic innervation|2
+النخاع الشوكي|Medulla spinalis|Spinal cord|2
+القناة الفقرية للعمود الفقري|Canalis vertebralis columnae vertebralis|Vertebral canal of the vertebral column|2
+العصب الشوكي|Nervus spinalis|Spinal nerve|2
+الفقرات الرقبية|Vertebrae cervicales|Cervical vertebrae|2
+الأعصاب الشوكية الرقبية|Nervi spinales cervicales|Cervical spinal nerves|2
+الجذع الودي الرقبي|Truncus sympathicus cervicalis|Cervical sympathetic trunk|2
+الجذع العلوي|Truncus superior|Superior trunk|2
+الجذر الرقبي|Radix cervicalis|Cervical root|2
+الجذع المتوسط|Truncus medius|Middle trunk|2
+الجذع السفلي|Truncus inferior|Inferior trunk|2
+الجذر الصدري|Radix thoracica|Thoracic root|2
+الحبال (الحزم)|Fasciculi|Cords (Fascicles)|2
+حزمة خلفية|Fasciculus posterior|Posterior cord|2
+الجذر الإنسي للعصب الناصف|Radix medialis nervi mediani|Medial root of the median nerve|2
+عصب تحت الترقوة|Nervus subclavius|Subclavian nerve|2
+العصب تحت الكتفي العلوي|Nervus subscapularis superior|Upper subscapular nerve|2
+العصب تحت الكتفي الأوسط|Nervus thoracodorsalis|Thoracodorsal nerve|2
+العصب الجلدي الساعدي الأنسي|Nervus cutaneus antebrachii medialis|Medial antebrachial cutaneous nerve|2
+العصب الجلدي العضدي الأنسي|Nervus cutaneus brachii medialis|Medial brachial cutaneous nerve|2
+العصب الصدري الأنسي|Nervus pectoralis medialis|Medial pectoral nerve|2
+الشريان المنعطف العضدي الخلفي|Arteria circumflexa humeri posterior|Posterior circumflex humeral artery|2
+حيز إبطي سفلي|Spatium intermusculare humerotricipitale|Triangular interval|2
+ثلم العصب الكعبري|Sulcus nervi radialis|Radial groove|2
+عصب جلدي عضدي خلفي|Nervus cutaneus brachii posterior|Posterior brachial cutaneous nerve|2
+عصب جلدي عضدي وحشي سفلي|Nervus cutaneus brachii lateralis inferior|Inferior lateral brachial cutaneous nerve|2
+عصب جلدي ساعدي خلفي|Nervus cutaneus antebrachii posterior|Posterior antebrachial cutaneous nerve|2
+أعصاب إصبعية ظهرية|Nervi digitales dorsales|Dorsal digital nerves|2
+مفصل المرفق|Articulatio cubiti|Elbow joint|2
+مفصل الرسغ|Articulatio radiocarpalis|Wrist joint|2
+عضلات الضرة|Musculi thenares|Thenar muscles|2
+فسحة وربية أولى|Spatium intercostale primum|First intercostal space|2
+الصدري الأخرمي|Thoracoacromialis|Thoracoacromial|2
+الصدري الوحشي|Thoracicus lateralis|Lateral thoracic|2
+فرع منعطف كتفي|Ramus circumflexus scapulae|Circumflex scapular branch|2
+منعطف عضدي أمامي|Circumflexa humeri anterior|Anterior humeral circumflex|2
+منعطف عضدي خلفي|Circumflexa humeri posterior|Posterior humeral circumflex|2
+شريان راجع كعبري|Arteria recurrens radialis|Radial recurrent artery|2
+الشريان الراجع بين عظمين|Arteria recurrens interossea|Interosseous recurrent artery|2
+الشريان الجانبي الزندي العلوي|Arteria collateralis ulnaris superior|Superior ulnar collateral artery|2
+الشريان الجانبي الزندي السفلي|Arteria collateralis ulnaris inferior|Inferior ulnar collateral artery|2
+القوس الراحية العميقة|Arcus palmaris profundus|Deep palmar arch|2
+الفرع الراجع الكعبري|Ramus recurrens radialis|Radial recurrent branch|2
+الفرع الراحي السطحي|Ramus palmaris superficialis|Superficial palmar branch|2
+الفرع الرسغي الراحي|Ramus carpalis palmaris|Palmar carpal branch|2
+الفرع الرسغي الظهري|Ramus carpalis dorsalis|Dorsal carpal branch|2
+الشريان الرئيسي للإبهام|Arteria princeps pollicis|Princeps pollicis artery|2
+الشريان الكعبري للسبابة|Arteria radialis indicis|Radialis indicis artery|2
+الوريد المرفقي الناصف|Vena mediana cubiti|Median cubital vein|2
+الوريد الساعدي الناصف|Vena mediana antebrachii|Median antebrachial vein|2
+النزح|Drainagium|Drainage|2
+الجذع اللمفاوي تحت الترقوي|Truncus lymphaticus subclavius|Subclavian lymphatic trunk|2
+القناة الصدرية|Ductus thoracicus|Thoracic duct|2
+الجيوب الحليبية|Sinus lactiferi|Lactiferous sinuses|2
+خط العرف الثديي الجنيني|Linea lactea|Embryonic mammary ridge line|2
+الفسحة الوربية الثلاثة|Spatium intercostale tertium|Third intercostal space|2
+اللعوة|Areola mammae|Areola|2
+العقد فوق الحجاب الحاجز|Nodi lymphoidei supradiaphragmatici|Supradiaphragmatic lymph nodes|2
+رباط أخرمي ترقوي|Ligamentum acromioclaviculare|Acromioclavicular ligament|2
+رباط غرابي ترقوي|Ligamentum coracoclaviculare|Coracoclavicular ligament|2
+رباط غرابي أخرمي|Ligamentum coracoacromiale|Coracoacromial ligament|2
+مفصل حقاني عضدي|Articulatio humeri|Glenohumeral joint|2
+شفا حقاني|Labrum glenoidale|Glenoid labrum|2
+غشاء زلالي|Membrana synovialis|Synovial membrane|2
+المفصل الكعبري الزندي البعيد|Articulatio radioulnaris distalis|Distal radioulnar joint|2
+المفاصل السنعية السلامية وبين السلامية|Articulationes metacarpophalangeae et interphalangeae|Metacarpophalangeal and interphalangeal joints|2`;
 const AN24=`a1|صخرة العظم الصدغي:|قمتها نحو الوحشي والخلف|فيها ثقوب لأربعة أعصاب قحفية|شكلها هرمي مخروطي|كل ما سبق صحيح|3|الصخرة هرم مخروطي قمته للأمام والإنسي، فالخيار الأول خاطئ.
 a1|العظم الأكثر مساهمة في تشكيل جوف الحجاج:|العظم الدمعي|العظم الوتدي|العظم الصدغي|كل ما سبق صحيح|2|الوتدي يشكل الجدار العلوي والوحشي؛ الدمعي صغير والصدغي لا يدخل الحجاج.
 a1|المعالم الأكثر مشاهدة على الوجه الداخلي للفك السفلي:|نفق الفكي السفلي|الخط الضرسي اللامي|حفرة الغدة تحت الفك السفلي|كل ما سبق صحيح|4|كلها معالم للوجه الداخلي للفك.
@@ -3036,15 +3549,15 @@ const cnt=T.reduce((m,x)=>m+x[1].length,0);
 app.innerHTML=`<div class="sh" style="--c:${c}"><button class="bk" onclick="nav('')">→</button><span class="pl">${n}</span></div>
 <div class="bn" style="--c:${c}"><div class="ic">${ic}</div><div><h2>${n}</h2><div class="mu">${cnt} ملفات واختبارات تعمل</div></div></div>
 <div class="tabs" style="--c:${c}">${T.length?T.map((x,i)=>`<button class="${i===t?"on":""}" onclick="st.tab=${i};render()">${x[0]}</button>`).join(""):""}</div>${items.join("")}`;if(!st.k)scrollTo(0,0)}
-function nodeEl(n,d,p){const[t,g,k]=n,C=["#9BE564","#34D399","#38BDF8","#A78BFA","#FBBF24"][d%5],ch=k&&k.length,[a,...r]=t.split(":");
+function nodeEl(n,d,p){const[t,g,k,cl,rd]=n,C=cl||p||["#9BE564","#34D399","#38BDF8","#A78BFA","#FBBF24"][d%5],ch=k&&k.length,[a,...r]=t.split(":");
 const e=document.createElement("div");e.className="nd"+(d<1?" op":"");if(g)e.dataset.g=g;
-e.innerHTML=`<div class="nr" style="--c:${C}"><span class="ar">${ch?"◂":"•"}</span><span class="tx"><b>${a}</b>${r.length?`<span class="r">:${r.join(":")}</span>`:""}</span>${g?`<span class="bg" style="--k:${CG[g][1]}" data-g="${g}">${CG[g][0]}</span>`:""}</div>`;
+e.innerHTML=`<div class="nr" style="--c:${C}"><span class="ar">${ch?"◂":"•"}</span><span class="tx"${rd?' style="color:#FF3B30;font-weight:700"':""}><b>${a}</b>${r.length?`<span class="r">:${r.join(":")}</span>`:""}</span>${g?[...g].map(x=>`<span class="bg" style="--k:${CG[x][1]}" data-g="${x}">${CG[x][0]}</span>`).join(""):""}</div>`;
 const row=e.firstChild;
 row.onclick=()=>{if(ch)e.classList.toggle("op")};
-if(g)row.querySelector(".bg").onclick=ev=>{ev.stopPropagation();pick(g)};
-if(ch){const w=document.createElement("div");w.className="kids";k.forEach(x=>w.appendChild(nodeEl(x,d+1)));e.appendChild(w)}
+if(g)row.querySelectorAll(".bg").forEach(b=>b.onclick=ev=>{ev.stopPropagation();pick(b.dataset.g)});
+if(ch){const w=document.createElement("div");w.className="kids";k.forEach(x=>w.appendChild(nodeEl(x,d+1,cl||p)));e.appendChild(w)}
 return e}
-function members(n,path,out){const[t,g,k]=n,p=path.concat(t.split(":")[0]);if(g)out.push([g,p.slice(1).join(" ← ")]);(k||[]).forEach(x=>members(x,p,out))}
+function members(n,path,out){const[t,g,k]=n,p=path.concat(t.split(":")[0]);if(g)[...g].forEach(x=>out.push([x,p.slice(1).join(" ← ")]));(k||[]).forEach(x=>members(x,p,out))}
 function map(){act=null;app.innerHTML=`<div class="sh"><button class="bk" onclick="nav('${CM.b}')">→</button><span class="pl" style="--c:${CM.c}">${CM.p}</span></div>
 <h3>${CM.t}</h3><div class="mu" style="margin-bottom:10px">اضغط الفرع لفتحه. العلامات الملونة تجمع المعلومات المتشابهة: اضغط عليها لترى التشابه والاختلاف.</div>
 <div class="lg2">${Object.keys(CG).map(g=>`<button data-g="${g}" style="--k:${CG[g][1]}" onclick="pick('${g}')">${CG[g][0]} ${CG[g][2]}</button>`).join("")}</div>
@@ -3054,9 +3567,9 @@ function pick(g){if(act===g){act=null}else act=g;
 document.querySelectorAll(".lg2 button").forEach(b=>b.classList.toggle("on",b.dataset.g===act));
 document.querySelectorAll("#tree .nd").forEach(e=>{e.classList.remove("dim","hl");e.style.removeProperty("--k")});
 const sh=$("#sheet");if(!act){sh.innerHTML="";return}
-const d=CG[g];document.querySelectorAll("#tree .nd").forEach(e=>{if(e.dataset.g===g){e.classList.add("hl");e.style.setProperty("--k",d[1]);let p=e.parentElement;while(p&&p.id!=="tree"){if(p.classList.contains("nd"))p.classList.add("op");p=p.parentElement}}else if(e.dataset.g)e.classList.add("dim")});
+const d=CG[g];document.querySelectorAll("#tree .nd").forEach(e=>{if((e.dataset.g||"").includes(g)){e.classList.add("hl");e.style.setProperty("--k",d[1]);let p=e.parentElement;while(p&&p.id!=="tree"){if(p.classList.contains("nd"))p.classList.add("op");p=p.parentElement}}else if(e.dataset.g)e.classList.add("dim")});
 const o=[];members(CT,[],o);
-sh.innerHTML=`<div class="sheet" style="--k:${d[1]}"><button class="x" onclick="pick('${g}')">✕</button><h4>${d[0]} ${d[2]}</h4><p class="s">✔ التشابه: ${d[3]}</p><p class="d">✖ الاختلاف: ${d[4]}</p><ul>${o.filter(x=>x[0]===g).map(x=>`<li>${x[1]}</li>`).join("")}</ul></div>`}
+sh.innerHTML=`<div class="sheet" style="--k:${d[1]}"><button class="x" onclick="pick('${g}')">✕</button><h4>${d[0]} ${d[2]}</h4><p class="s">✔ التشابه: ${d[3]}</p><p class="d">✖ الاختلاف: ${d[4]}</p><ul>${o.filter(x=>x[0]===g).map((x,i)=>`<li onclick="jn(${i})" style="cursor:pointer">↩ ${x[1]}</li>`).join("")}</ul></div>`}
 
 const sh0=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const LS={get(k){try{return JSON.parse(localStorage.getItem("sciteam_mcq_v2:"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("sciteam_mcq_v2:"+k,JSON.stringify(v))}catch(e){}}};
@@ -3064,8 +3577,8 @@ const colOf=s=>SUB.find(x=>x[0]===s)[2],hd=(t,c,b)=>`<div class="sh" style="--c:
 const QB=[{id:"an24",sub:"anat",y:"2024",t:"التشريح الوصفي 1",n:"دورة التشريح الوصفي 1 – 2024",secs:AN24S,raw:AN24}];
 QB.forEach(c=>c.qs=c.raw.trim().split("\n").map((l,i)=>{const p=l.split("|"),ok=j=>j>=4&&/^[1-4]$/.test(p[j])&&+p[j]<=j-2;let j=p.length-2;if(!ok(j))j--;const o=p.slice(2,j);return{id:c.id+i,s:p[0],q:p[1],o,a:o[p[j]-1],e:p[j+1]||""}}));
 const REAL={
-anat:{q:[["دورة التشريح الوصفي 1 – 2025","68 سؤال · اختيار من متعدد","l-anat-x25"],["دورة التشريح الوصفي 1 – 2024","68 سؤال · اختيار من متعدد · تدريب ذكي","l-anat-x"]],s:[["تدريب مصطلحات التشريح","اختر الاسم المطلوب · مراجعة متباعدة حسب الموعد","l-anat-t"],["بطاقات المصطلحات","بطاقات قلب سريعة + قائمة بحث","t-anat"]],pr:[["رأس وعنق – مذاكرة","سلايدات بسهمين · عظام وعضلات · تصحيح تلقائي","prac-hn"],["عملي امتحان – نظري العملي","طرف علوي وسفلي · عصب وتروية وعمل العضلات · تصحيح تلقائي","prac-thy"]]},
-hist:{a:[["علم الأنسجة النظري – اتمتات","اتمتات · المحاضرة 4: النسيج الضام","l-hist-at"]],l:[["المحاضرة 3: ميزات الظهارات والغدد","ملخص الفريق العلمي","l-hist-n"],["المحاضرة 4: النسيج الضام","خريطة ذهنية تفاعلية","hist-map"]],q:[["دورة علم الأنسجة 2026","70 سؤال · اختيار من متعدد","l-hist-x"],["دورة 2025 – علم الأنسجة العام","70 سؤالاً · 9 محاضرات · اختيار من متعدد","q-hs25"],["دورة 2024 – علم الأنسجة العام","70 سؤالاً · 9 محاضرات · اختيار من متعدد","q-hs24"]],s:[["تدريب النسج (السلايدات)","الجلسات 1 و2 و3 · أكمل الفراغ · اختر الإجابة · تعرّف على المحضر · اكتب الكتابة الامتحانية","l-hist-t"],["خريطة ذهنية: النسيج الضام","شجرة تفاعلية مع علامات التشابه","hist-map"],["Mind maps: الإفراز والموصلات والغدد","مقارنات للحفظ","l-hist-m"]]},
+anat:{q:[["دورة التشريح الوصفي 1 – 2025","68 سؤال · اختيار من متعدد","l-anat-x25"],["دورة التشريح الوصفي 1 – 2024","68 سؤال · اختيار من متعدد · تدريب ذكي","l-anat-x"]],s:[["تدريب مصطلحات التشريح","اختر الاسم المطلوب · مراجعة متباعدة حسب الموعد · اختيار أكثر من قسم","l-anat-t"],["تدريب كتابة المصطلحات","اكتب المصطلح بالعربي أو اللاتيني · اختيار أكثر من قسم","prac-ty"],["بطاقات المصطلحات","بطاقات قلب سريعة + قائمة بحث","t-anat"]],pr:[["رأس وعنق – مذاكرة","سلايدات بسهمين · عظام وعضلات · تصحيح تلقائي","prac-hn"],["عملي امتحان – نظري العملي","طرف علوي وسفلي · عصب وتروية وعمل العضلات · تصحيح تلقائي","prac-thy"]]},
+hist:{a:[["علم الأنسجة النظري – اتمتات","اتمتات · المحاضرة 4: النسيج الضام","l-hist-at"]],l:[["المحاضرة 3: ميزات الظهارات والغدد","ملخص الفريق العلمي","l-hist-n"],["المحاضرة 4: النسيج الضام","خريطة ذهنية تفاعلية","hist-map"]],q:[["دورة علم الأنسجة 2026","70 سؤال · اختيار من متعدد","l-hist-x"],["دورة 2025 – علم الأنسجة العام","70 سؤالاً · 9 محاضرات · اختيار من متعدد","q-hs25"],["دورة 2024 – علم الأنسجة العام","70 سؤالاً · 9 محاضرات · اختيار من متعدد","q-hs24"]],s:[["تدريب النسج (السلايدات)","الجلسات 1 إلى 5 · أكمل الفراغ · اختر الإجابة · تعرّف على المحضر · اكتب الكتابة الامتحانية","l-hist-t"],["خريطة ذهنية: النسيج الضام","شجرة تفاعلية مع علامات التشابه","hist-map"],["Mind maps: الإفراز والموصلات والغدد","مقارنات للحفظ","l-hist-m"]]},
 bio:{p:[["نقاط امتحانية","شرح مختصر + أسئلة مباشرة للتأكد (24 سؤال)","l-bio-p"]],q:[["دورة الكيمياء الحيوية 2026","67 سؤال · اختيار من متعدد","l-bio-x"],["دورة الكيمياء الحيوية 2025","70 سؤال · اختيار من متعدد","l-bio-x25"],["دورة الكيمياء الحيوية 2024","65 سؤال · اختيار من متعدد","l-bio-x24"]],s:[["الملخصات والعملي","ستُضاف لاحقاً",""]],pr:[["ملخص السكريات","جدول الأحاديات والثنائيات: مختزِل؟ ألدهيدي أم كيتوني؟","prac-sugars"],["ملخص التجارب (السكريات والحموض الأمينية)","12 تجربة: الهدف والكاشف والطريقة والنتيجة + مقارنات","prac-exp"],["اختبار فهلنغ – تدريب كتابي","24 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-fehl"],["اختبار موليش – تدريب كتابي","23 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-mol"],["اختبار سيلفانوف – تدريب كتابي","20 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-sel"],["اختبار بارفوئيد – تدريب كتابي","19 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-bar"]]},
 psy:{l:[["المحاضرة 1: موضوع علم النفس وفروعه","شرح بجداول ومخططات وروابط المشترك والفرق","psy-l1"],["خريطة ذهنية: علم النفس وفروعه","شجرة تفاعلية مع علامات التشابه والاختلاف","psy-map"],["ملخصات علم النفس","5 محاضرات من كتاب د. مهند إبراهيم","l-psy-n"],["Mind maps علم النفس","بافلوف مقابل سكنر، التعزيز والعقاب، ABC","l-psy-m"]],q:[["دورة علم النفس 2025","69 سؤال · اختيار من متعدد","l-psy-x"]]},
 eng:{q:[["دورة اللغة الإنجليزية 3 – 2026","66 سؤال · اختيار من متعدد","l-eng-x"]]},
