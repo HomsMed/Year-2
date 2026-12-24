@@ -3783,7 +3783,7 @@ anat:{q:[["دورة التشريح الوصفي 1 – 2025","68 سؤال · اخ
 hist:{a:[["علم الأنسجة النظري – اتمتات","اتمتات · المحاضرة 4: النسيج الضام","l-hist-at"]],l:[["المحاضرة 3: ميزات الظهارات والغدد","ملخص الفريق العلمي","l-hist-n"],["المحاضرة 4: النسيج الضام","خريطة ذهنية تفاعلية","hist-map"]],q:[["دورة علم الأنسجة 2026","70 سؤال · اختيار من متعدد","l-hist-x"],["دورة 2025 – علم الأنسجة العام","70 سؤالاً · 9 محاضرات · اختيار من متعدد","q-hs25"],["دورة 2024 – علم الأنسجة العام","70 سؤالاً · 9 محاضرات · اختيار من متعدد","q-hs24"]],s:[["تدريب النسج (السلايدات)","الجلسات 1 إلى 8 · أكمل الفراغ · اختر الإجابة · تعرّف على المحضر · اكتب اسم النسيج · الكتابة الامتحانية · اختيار متعدد","l-hist-t"],["🔬 مذاكرة نسج","تعرّف على المحضر خلال 10–15 ثانية · كل ما تسرّع يقل الوقت · لحد مذاكرة 23/12","l-hist-mz"],["خريطة ذهنية: النسيج الضام","شجرة تفاعلية مع علامات التشابه","hist-map"],["Mind maps: الإفراز والموصلات والغدد","مقارنات للحفظ","l-hist-m"]]},
 bio:{p:[["نقاط امتحانية","شرح مختصر + أسئلة مباشرة للتأكد (24 سؤال)","l-bio-p"]],q:[["دورة الكيمياء الحيوية 2026","67 سؤال · اختيار من متعدد","l-bio-x"],["دورة الكيمياء الحيوية 2025","70 سؤال · اختيار من متعدد","l-bio-x25"],["دورة الكيمياء الحيوية 2024","65 سؤال · اختيار من متعدد","l-bio-x24"]],s:[["الملخصات والعملي","ستُضاف لاحقاً",""]],pr:[["كاشف المجهول","المخطط + التجارب والمقادير + أسئلة ترتيب الخطوات","prac-unk"],["ملخص السكريات","جدول الأحاديات والثنائيات: مختزِل؟ ألدهيدي أم كيتوني؟","prac-sugars"],["ملخص التجارب (السكريات والحموض الأمينية)","12 تجربة: الهدف والكاشف والطريقة والنتيجة + مقارنات","prac-exp"],["اختبار فهلنغ – تدريب كتابي","24 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-fehl"],["اختبار موليش – تدريب كتابي","23 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-mol"],["اختبار سيلفانوف – تدريب كتابي","20 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-sel"],["اختبار بارفوئيد – تدريب كتابي","19 سؤال · اكتب جوابك ثم قارنه بالنموذجي","prac-bar"]]},
 psy:{l:[["المحاضرة 1: موضوع علم النفس وفروعه","شرح بجداول ومخططات وروابط المشترك والفرق","psy-l1"],["خريطة ذهنية: علم النفس وفروعه","شجرة تفاعلية مع علامات التشابه والاختلاف","psy-map"],["ملخصات علم النفس","5 محاضرات من كتاب د. مهند إبراهيم","l-psy-n"],["Mind maps علم النفس","بافلوف مقابل سكنر، التعزيز والعقاب، ABC","l-psy-m"]],q:[["دورة علم النفس 2025","69 سؤال · اختيار من متعدد","l-psy-x"]]},
-eng:{q:[["دورة اللغة الإنجليزية 3 – 2026","66 سؤال · اختيار من متعدد","l-eng-x"]]},
+eng:{s:[["مصطلحات","بحث بالكتابة · وحدات · قوائم (صعبة / أنساها / محفوظة) · مراجعة","prac-terms"]],q:[["دورة اللغة الإنجليزية 3 – 2026","66 سؤال · اختيار من متعدد","l-eng-x"]]},
 ara:{q:[["دورة اللغة العربية 2024","50 سؤال · النصوص والنحو والإملاء","l-ara-x"]]}};
 let Z=null;
 function quiz(id){if(!Z)Z={c:QB.find(x=>x.id===id),sel:new Set()};qsetup();scrollTo(0,0)}
@@ -4127,7 +4127,7 @@ var stl=document.createElement("style");stl.textContent=css;document.head.append
 var TESTS=[
 {id:"mol",n:"اختبار مولش",en:"Molisch",ref:"م1 ص9",goal:"نقطة البداية: سكر أم لا؟",
  comp:"2% ألفا نفتول مذاب في الكحول الإيثيلي (أو 1% ثيمول مذاب في الكحول الإيثيلي).",
- steps:["2 مل من المجهول","+ 2 مل من حمض الكبريت المركز","+ 15 قطرة من كاشف مولش تُضاف بزاوية 45° وببطء على جدار الأنبوب"],
+ steps:["2 مل من المجهول","+ 15 قطرة من كاشف مولش","+ 2 مل من حمض الكبريت المركز يُضاف ببطء بزاوية 45° على جدار الأنبوب"],
  time:"",pos:"ظهور حلقة بنفسجية ← المادة سكر.",neg:"سلبي ← ليست سكراً (بروتين / حمض أميني).",
  need:["كاشف مولش","حمض الكبريت المركز"]},
 {id:"feh",n:"اختبار فهلنغ",en:"Fehling",ref:"م1 ص14",goal:"سكر مرجع أم غير مرجع؟",
@@ -4188,7 +4188,7 @@ var TREE={l:"اختبار مولش",t:"mol",ch:[
 
 /* ---------- أسئلة الترتيب ---------- */
 var QS=[
-{k:"s",q:"رتّب خطوات اختبار مولش",s:["ضع 2 مل من المجهول","أضف 2 مل من حمض الكبريت المركز","أضف 15 قطرة من كاشف مولش بزاوية 45° وببطء على جدار الأنبوب","راقب الحلقة البنفسجية (إيجابي ← سكر)"]},
+{k:"s",q:"رتّب خطوات اختبار مولش",s:["ضع 2 مل من المجهول","أضف 15 قطرة من كاشف مولش","أضف 2 مل من حمض الكبريت المركز ببطء بزاوية 45° على جدار الأنبوب","راقب الحلقة البنفسجية (إيجابي ← سكر)"]},
 {k:"s",q:"رتّب خطوات اختبار فهلنغ",s:["اخلط فهلنغ A وB بحجمين متساويين مباشرة قبل الاستخدام","ضع 2 مل من المجهول","أضف 1 مل من كاشف فهلنغ","ضع الأنبوب في حمام مائي (3–5 دقائق، أو 5–7)","راقب الراسب الأحمر الآجري Cu₂O (إيجابي ← مرجع)"]},
 {k:"s",q:"رتّب خطوات اختبار بارفوئيد",s:["ضع 2 مل من المجهول","أضف 1 مل من كاشف بارفوئيد","ضع الأنبوب في حمام مائي","احسب الزمن حتى ظهور الراسب الأحمر الآجري (الحد الفاصل 7 دقائق)","7 دقائق أو أقل ← أحادي، وأكثر من 7 دقائق ← ثنائي"]},
 {k:"s",q:"رتّب خطوات اختبار سلفانوف",s:["ضع 2 مل من المجهول","أضف 1 مل من كاشف سلفانوف","ضع الأنبوب في حمام مائي","احسب الزمن حتى ظهور اللون الأحمر الكرزي على كامل المحلول (الحد الفاصل 7 دقائق)","أقل من 7 دقائق ← كيتوني، وأكثر من 7 دقائق ← ألدهيدي"]},
@@ -4311,7 +4311,7 @@ function tabTests(b){
 
 /* ---------- المقادير ---------- */
 function tabQty(b){
- var rows=[["مولش","2 مل","2 مل حمض كبريت مركز + 15 قطرة كاشف (45° على الجدار)","—"],
+ var rows=[["مولش","2 مل","15 قطرة كاشف مولش + 2 مل حمض كبريت مركز (ببطء، 45° على الجدار)","—"],
  ["فهلنغ","2 مل","1 مل كاشف (A وB بحجمين متساويين)","حمام مائي 3–5 د (أو 5–7)"],
  ["بارفوئيد","2 مل","1 مل كاشف","حمام مائي · 7 د حد فاصل"],
  ["سلفانوف","2 مل","1 مل كاشف","حمام مائي · 7 د حد فاصل"],
@@ -4369,5 +4369,1263 @@ function quizEnd(b){var z=U.qz,n=z.list.length;
 var old=window.PRAC;
 window.PRAC=function(h){if(h==="prac-unk"){try{page()}catch(e){APP.innerHTML='<div class="unk-box">تعذر فتح الصفحة: '+esc(e&&e.message||e)+'</div>'}return}return old?old.apply(this,arguments):undefined};
 try{if(location.hash.slice(1)==="prac-unk"&&typeof render==="function")render()}catch(e){}
+})();
+</script><script>/* ===== 🌐 مصطلحات (الإنجليزية الطبية): بحث + وحدات + قوائم + مراجعة ===== */
+(function(){
+if(window.__terms)return;window.__terms=1;
+var APP=document.getElementById("app"),KEY="terms-v1",BLUE="#38BDF8";
+
+var DATA=`
+## Unit 1 — Health and illness
+health|الصحة
+illness|المرض
+disease|المرض
+healthy|سليم / يتمتع بصحة جيدة
+fit|لائق بدنيًا
+well|بخير / معافى
+unhealthy|غير صحي
+unfit|غير لائق بدنيًا
+unwell|متوعك / ليس بخير
+poorly|مريض / بحالة سيئة
+sickness|المرض / الغثيان أو القيء
+sleeping sickness|مرض النوم
+travel sickness|دوار السفر
+nausea|الغثيان
+vomiting|القيء
+diarrhoea|الإسهال
+recovery|التعافي / الشفاء
+recover|يتعافى
+improve|يتحسن
+improvement|تحسن
+deteriorate|يتدهور
+deterioration|تدهور
+get over an illness|يتعافى من مرض
+get better|يتحسن
+get worse|يسوء / يتدهور
+relapse|انتكاس
+remission|هدوء المرض / فترة هجوع المرض
+complete remission|هجوع كامل للمرض
+good health|صحة جيدة
+poor health|صحة سيئة
+general health|الصحة العامة
+condition|الحالة الصحية
+full recovery|الشفاء التام
+complete recovery|التعافي الكامل
+## Unit 2 — Parts of the body 1
+body|الجسم
+jaw|الفك
+mandible|الفك السفلي
+neck|الرقبة
+shoulder|الكتف
+armpit|الإبط
+axilla|الإبط
+upper arm|العضد / الجزء العلوي من الذراع
+elbow|المرفق
+back|الظهر
+buttock|الإلية
+wrist|الرسغ
+thigh|الفخذ
+calf|ربلة الساق
+leg|الساق / الطرف السفلي
+chest|الصدر
+thorax|الصدر / القفص الصدري
+breast|الثدي
+stomach|البطن / المعدة بحسب السياق
+tummy|البطن، تعبير عامي
+abdomen|البطن
+navel|السرة
+umbilicus|السرة
+hip|الورك
+groin|الأربية
+inguinal region|المنطقة الأربية
+knee|الركبة
+patella|الرضفة / صابونة الركبة
+shin|قصبة الساق
+limb|طرف
+upper limb|الطرف العلوي
+lower limb|الطرف السفلي
+trunk|الجذع
+pain|الألم
+radiation of pain|انتشار الألم
+start in|يبدأ في
+go into|يمتد إلى
+go down|يمتد إلى أسفل
+loin|الخاصرة
+carpus|الرسغ
+coxa|الورك
+cubitus|المرفق
+mamma|الثدي
+nates|الإليتان
+common word|الكلمة الشائعة
+anatomical term|المصطلح التشريحي
+## Unit 3 — Parts of the body 2
+# Abdominal organs
+organ|عضو
+liver|الكبد
+hepatic|كبدي
+pancreas|البنكرياس
+duodenum|الاثنا عشر
+gall bladder|المرارة
+stomach|المعدة
+spleen|الطحال
+kidney|الكلية
+bowel|الأمعاء
+intestine|الأمعاء
+small intestine|الأمعاء الدقيقة
+small bowel|الأمعاء الدقيقة
+large intestine|الأمعاء الغليظة
+large bowel|الأمعاء الغليظة
+anus|الشرج
+rectum|المستقيم
+back passage|الممر الخلفي، تعبير مبسط للشرج والمستقيم
+# Chest and respiratory system
+chest|الصدر
+thorax|الصدر / القفص الصدري
+heart|القلب
+respiratory system|الجهاز التنفسي
+respiration|التنفس
+airway|مجرى الهواء
+airways|المسالك الهوائية
+lung|الرئة
+lobe|فص
+lobes|الفصوص
+left lung|الرئة اليسرى
+right lung|الرئة اليمنى
+larynx|الحنجرة
+trachea|الرغامى / القصبة الهوائية
+windpipe|القصبة الهوائية
+bronchus|الشُّعبة الهوائية
+bronchioles|القصيبات الهوائية
+diaphragm|الحجاب الحاجز
+# Urinary system
+pelvis|الحوض
+bladder|المثانة
+ureter|الحالب
+urethra|الإحليل / مجرى البول
+urine|البول
+empty your bladder|يفرغ المثانة / يتبول
+pass urine|يتبول / يطرح البول
+# Diseases and affected organs
+hepatitis|التهاب الكبد
+pneumonia|التهاب الرئة
+nephritis|التهاب الكلية
+gastric ulcer|قرحة المعدة
+cystitis|التهاب المثانة
+angina pectoris|الذبحة الصدرية
+cholecystitis|التهاب المرارة
+ulcerative colitis|التهاب القولون التقرحي
+abdominal organ|عضو بطني
+enlarged organ|عضو متضخم
+palpable|محسوس بالجس
+right upper quadrant|الربع العلوي الأيمن
+left upper quadrant|الربع العلوي الأيسر
+## Unit 4 — Functions of the body
+# Eating and the senses
+appetite|الشهية
+stimulate|يحفز
+saliva|اللعاب
+chew|يمضغ
+swallow|يبلع
+nauseous|يشعر بالغثيان
+vomit|يتقيأ
+smell|الشم / الرائحة
+taste|التذوق / الطعم
+sight|البصر
+vision|الرؤية
+hearing|السمع
+touch|اللمس
+sensation|الإحساس
+feeling|الشعور / الإحساس
+numbness|الخدر / فقدان الإحساس
+# Body functions
+speaking|الكلام
+speak|يتكلم
+speech|الكلام / النطق
+walking|المشي
+walk|يمشي
+gait|المشية
+breathing|التنفس
+respiration|التنفس
+inhale|يستنشق
+breathe in|يتنفس إلى الداخل
+exhale|يزفر
+breathe out|يتنفس إلى الخارج
+breath|النَّفَس
+urination|التبول
+micturition|التبول
+urinate|يتبول
+micturate|يتبول
+pass water|يتبول
+urine|البول
+defecation|التبرز
+defecate|يتبرز
+faeces|البراز
+stools|البراز
+menstruation|الحيض / الدورة الشهرية
+menstruate|تحيض
+period|الدورة الشهرية
+sweat|يتعرق
+shake|يرتجف
+cry|يبكي
+difficulty|صعوبة
+trouble|مشكلة / صعوبة
+problems|مشكلات
+pain|ألم
+# Symptoms related to functions
+dysuria|عسر التبول
+dysphagia|عسر البلع
+diplopia|ازدواج الرؤية
+dysphasia|عسر الكلام / اضطراب اللغة
+dyspnoea|ضيق النفس
+peripheral neuropathy|اعتلال الأعصاب المحيطية
+oesophageal stricture|تضيق المريء
+prostatic hypertrophy|تضخم البروستاتا
+hyperthyroidism|فرط نشاط الغدة الدرقية
+Parkinsonism|أعراض شبيهة بمرض باركنسون
+left heart failure|فشل القلب الأيسر
+pass stools|يتبرز
+sense of smell|حاسة الشم
+sense of taste|حاسة التذوق
+## Unit 5 — Medical practitioners 1
+# Medical professionals
+medical practitioner|ممارس طبي
+doctor|طبيب
+qualified|مؤهل
+qualification|مؤهل / شهادة
+registered|مسجل
+register|يسجل / السجل
+practise|يمارس المهنة
+clinician|طبيب سريري
+general practitioner|طبيب عام
+GP|طبيب عام
+family doctor|طبيب الأسرة
+group practice|عيادة جماعية
+health centre|مركز صحي
+specialist|اختصاصي
+specialty|اختصاص
+specialize in|يتخصص في
+surgery|الجراحة
+internal medicine|الطب الباطني
+surgeon|جرّاح
+physician|طبيب باطني
+private health care|رعاية صحية خاصة
+consulting room|غرفة استشارة
+consulting rooms|عيادات الاستشارة
+# Specialties
+cardiologist|طبيب قلب
+cardiology|طب القلب
+geriatrician|طبيب طب الشيخوخة
+geriatrics|طب الشيخوخة
+anaesthetist|طبيب تخدير
+anaesthetics|التخدير
+dermatologist|طبيب جلدية
+dermatology|طب الجلدية
+rheumatologist|طبيب روماتيزم
+rheumatology|طب الروماتيزم
+traumatologist|طبيب الإصابات والرضوض
+traumatology|طب الإصابات والرضوض
+paediatrician|طبيب أطفال
+paediatrics|طب الأطفال
+obstetrician|طبيب توليد
+obstetrics|طب التوليد
+pathologist|طبيب علم الأمراض
+pathology|علم الأمراض
+oncologist|طبيب أورام
+oncology|علم الأورام
+psychiatrist|طبيب نفسي
+psychiatry|الطب النفسي
+neurosurgeon|جرّاح أعصاب
+neurosurgery|جراحة الأعصاب
+# Useful expressions
+working with children|العمل مع الأطفال
+elderly patients|المرضى المسنون
+detailed anatomy|التشريح التفصيلي
+surgical specialties|الاختصاصات الجراحية
+good with your hands|ماهر في استخدام اليدين
+good at making decisions|جيد في اتخاذ القرارات
+assist at an operation|يساعد في عملية جراحية
+minor operation|عملية بسيطة
+tie off an artery|يربط الشريان
+consult|يستشير / يفحص في استشارة
+consultation|استشارة
+assistant|مساعد
+assistance|مساعدة
+graduate|يتخرج / خريج
+graduation|تخرج
+qualify|يصبح مؤهلًا
+qualification|مؤهل / شهادة
+practice|ممارسة المهنة / عيادة
+## Unit 6 — Medical practitioners 2
+# Hospital staff
+hospital staff|طاقم المستشفى
+medical staff|الطاقم الطبي
+pre-registration house officer|طبيب مقيم قبل التسجيل
+house officer|طبيب حديث التخرج في بداية التدريب
+PRHO|طبيب السنة الأولى بعد التخرج
+Foundation Year 1 doctor|طبيب السنة الأولى من برنامج التدريب
+senior house officer|طبيب مقيم أول
+SHO|طبيب السنة الثانية من التدريب
+Foundation Year 2 doctor|طبيب السنة الثانية من برنامج التدريب
+specialist registrar|طبيب مسجل في تدريب اختصاصي
+SpR|طبيب مسجل اختصاصي
+non-training registrar|طبيب مسجل غير متدرب
+consultant|استشاري
+associate specialist|اختصاصي مشارك
+medical director|المدير الطبي
+clinical director|المدير السريري
+postgraduate training|تدريب بعد التخرج
+Foundation Programme|برنامج التدريب الأساسي
+# Hospital work
+consultant physician|استشاري طب باطني
+consultant surgeon|استشاري جراحة
+team|فريق
+multidisciplinary team|فريق متعدد التخصصات
+allied health professional|أخصائي من المهن الصحية المساندة
+physiotherapist|أخصائي علاج طبيعي
+ward|جناح
+admit|يدخل إلى المستشفى
+be admitted|يُدخل إلى المستشفى
+clerk a patient|يأخذ التاريخ المرضي للمريض
+take a medical history|يأخذ التاريخ المرضي
+investigation|استقصاء طبي / فحص
+test|اختبار / فحص
+X-ray|صورة أشعة سينية
+ECG|تخطيط كهربية القلب
+provisional diagnosis|التشخيص المبدئي
+treatment|العلاج
+new admission|مريض دخل حديثًا إلى المستشفى
+ward round|جولة الجناح
+management|تدبير / خطة علاج
+discharge|يخرج المريض من المستشفى
+be discharged|يُخرج من المستشفى
+# Working hours
+shift|نوبة عمل
+on call|مناوب / متاح للاستدعاء
+rota|جدول المناوبات
+radio pager|جهاز النداء اللاسلكي
+bleeper|جهاز النداء
+on duty|في الخدمة / مناوب
+charge nurse|الممرض المسؤول
+intravenous line|خط وريدي
+request form|استمارة طلب
+blood test|فحص دم
+training programme|برنامج التدريب
+lecture|محاضرة
+tutorial|درس تطبيقي / حلقة تعليمية
+# Common combinations
+associate specialist|اختصاصي مشارك
+house officer|طبيب مقيم مبتدئ
+provisional diagnosis|تشخيص مبدئي
+radio pager|جهاز نداء لاسلكي
+ward round|جولة الجناح
+on call|مناوب
+new admission|مريض جديد مقبول في المستشفى
+discharge a patient|يخرج مريضًا من المستشفى
+clerk a patient|يأخذ التاريخ المرضي للمريض
+## Unit 14 — Symptoms and signs
+symptom|عَرَض
+sign|علامة سريرية
+finding|نتيجة / موجود سريري
+complaint|شكوى
+complain of|يشكو من
+present|يحضر / يتظاهر سريريًا
+presentation|العرض السريري
+presenting symptom|العرض الرئيسي
+presenting complaint|الشكوى الرئيسية
+fatigue|تعب / إرهاق
+tiredness|التعب
+lethargy|الخمول
+lassitude|الوهن
+exhaustion|الإنهاك
+malaise|توعك عام
+anorexia|فقدان الشهية
+appetite|الشهية
+weight gain|زيادة الوزن
+weight loss|فقدان الوزن
+constipation|الإمساك
+motions|البراز / حركات الأمعاء
+regular|منتظم
+worn out|منهك تمامًا
+exhausted|مرهق
+off-colour|يشعر بالتوعك
+out of sorts|ليس على ما يرام
+not feeling oneself|لا يشعر بأنه في حالته المعتادة
+put on weight|يزداد وزنًا
+gain weight|يكتسب وزنًا
+lose weight|يفقد وزنًا
+disturbed sleep|اضطراب النوم
+progressive|مترقٍ / يزداد تدريجيًا
+history|قصة مرضية / تاريخ مرضي
+increasing|متزايد
+previously|سابقًا
+case report|تقرير حالة
+## Unit 15 — Blood
+blood|الدم
+full blood count|تعداد الدم الكامل
+FBC|تعداد الدم الكامل
+haemoglobin|الهيموغلوبين
+red blood cell|خلية دم حمراء
+erythrocyte|كرية حمراء
+white blood cell|خلية دم بيضاء
+leucocyte|كرية بيضاء
+platelet|صفيحة دموية
+thrombocyte|صفيحة دموية
+cell volume|حجم الخلية
+erythrocyte sedimentation rate|سرعة تثفل الكريات الحمراء
+ESR|سرعة تثفل الكريات الحمراء
+anaemia|فقر الدم
+bleeding|النزف
+blood loss|فقدان الدم
+chronic blood loss|فقدان الدم المزمن
+destruction|تخرب / تدمير
+production|إنتاج
+deficient in|ناقص في
+iron deficiency|نقص الحديد
+iron|الحديد
+severe|شديد
+differential diagnosis|التشخيص التفريقي
+most likely diagnosis|التشخيص الأكثر احتمالًا
+aplastic anaemia|فقر الدم اللاتنسجي
+leukaemia|ابيضاض الدم / اللوكيميا
+pernicious anaemia|فقر الدم الخبيث
+exclude|يستبعد
+adequate|كافٍ
+rare|نادر
+neurological symptoms|أعراض عصبية
+paraesthesia|تنميل / إحساس نخزي
+gastric mucosa|مخاطية المعدة
+atrophy|ضمور
+intrinsic factor|العامل الداخلي
+malabsorption|سوء الامتصاص
+onset|بداية المرض
+insidious|خفي ومتدرج
+progressively increasing|متزايد تدريجيًا
+pallor|شحوب
+jaundice|يرقان
+breakdown|تحلل / تفتت
+bone marrow|نقي العظم
+sore tongue|لسان مؤلم
+glossitis|التهاب اللسان
+symmetrical|متناظر
+vibration sense|إحساس الاهتزاز
+weakness|ضعف
+ataxia|ترنح
+palpable|محسوس بالجس
+deficient diet|حمية ناقصة
+purpura|فرفرية / نزف جلدي
+## Unit 16 — Bones
+bone|عظم
+skull|الجمجمة
+cranium|القحف
+jaw bone|عظم الفك
+mandible|الفك السفلي
+spine|العمود الفقري
+vertebral column|العمود الفقري
+breastbone|عظم القص
+sternum|القص
+rib|ضلع
+costa|ضلع
+collarbone|الترقوة
+clavicle|الترقوة
+shoulder blade|لوح الكتف
+scapula|لوح الكتف
+thigh bone|عظم الفخذ
+femur|عظم الفخذ
+kneecap|صابونة الركبة
+patella|الرضفة
+shinbone|عظم الظنبوب / قصبة الساق
+tibia|الظنبوب
+fracture|كسر
+greenstick fracture|كسر الغصن الأخضر
+displaced fracture|كسر مزاح
+comminuted fracture|كسر مفتت
+impacted fracture|كسر انغلاقي
+open fracture|كسر مفتوح
+compound fracture|كسر مركب / مفتوح
+pathological fracture|كسر مرضي
+fatigue fracture|كسر إجهادي
+stress fracture|كسر نتيجة الإجهاد
+trauma|رض / إصابة
+fragment|قطعة عظمية / شظية
+heal|يلتئم
+unite|يلتحم
+union|التحام
+reduce|يردّ الكسر إلى موضعه
+reduction|ردّ الكسر
+fixation|تثبيت
+external fixation|تثبيت خارجي
+internal fixation|تثبيت داخلي
+splint|جبيرة
+plaster of Paris cast|جبس
+pin|دبوس / مسمار عظمي
+plate and screws|صفيحة وبراغي
+malunion|التحام سيئ / التحام غير صحيح
+displaced position|وضع مزاح
+## Unit 17 — Childhood
+childhood|الطفولة
+child|طفل
+infant|رضيع / طفل صغير
+infancy|مرحلة الرضاعة والطفولة المبكرة
+puberty|البلوغ
+sexual maturity|النضج الجنسي
+milestone|مرحلة نمائية مهمة
+development|التطور
+sitting|الجلوس
+crawling|الحبو
+first words|الكلمات الأولى
+walking|المشي
+talking|الكلام
+measles|الحصبة
+German measles|الحصبة الألمانية
+chickenpox|جدري الماء
+mumps|النكاف
+whooping cough|السعال الديكي
+croup|الخانوق
+scarlet fever|الحمى القرمزية
+rheumatic fever|الحمى الروماتيزمية
+lockjaw|الكزاز
+tetanus|الكزاز
+polio|شلل الأطفال
+coeliac disease|الداء الزلاقي / السيلياك
+small intestine|الأمعاء الدقيقة
+sensitivity to gluten|التحسس من الغلوتين
+weaning|الفطام
+cereal|حبوب غذائية
+clinical feature|سمة سريرية
+malabsorption|سوء الامتصاص
+failure to thrive|فشل النمو
+malnutrition|سوء التغذية
+malnourished|سيئ التغذية
+abdominal distension|انتفاخ البطن
+delayed growth|تأخر النمو
+delayed puberty|تأخر البلوغ
+short stature|قصر القامة
+fetal alcohol syndrome|متلازمة الكحول الجنينية
+nourish|يغذي
+nutrition|التغذية
+nourishment|التغذية
+delay|يؤخر / تأخر
+distend|يسبب الانتفاخ
+distension|انتفاخ
+thrive|ينمو بشكل جيد
+## Unit 18 — The endocrine system
+endocrine system|جهاز الغدد الصماء
+hormone|هرمون
+circulating hormone|هرمون دوراني في الدم
+excess|فرط / زيادة
+deficiency|نقص
+hyperthyroidism|فرط نشاط الغدة الدرقية
+hypothyroidism|قصور الغدة الدرقية
+inhibit|يثبط
+inhibition|تثبيط
+production|إنتاج
+replacement therapy|العلاج التعويضي
+deficient in insulin|يعاني نقص الإنسولين
+negative feedback|تغذية راجعة سلبية
+hypothalamus|الوطاء / تحت المهاد
+pituitary|الغدة النخامية
+thyroid|الغدة الدرقية
+peripheral tissue|نسيج محيطي
+secrete|يفرز
+secretion|إفراز
+trigger|يحفز / يطلق
+stimulate|ينبه / يحفز
+stimulation|تنبيه / تحفيز
+synthesis|تصنيع
+release|إطلاق / إفراز
+thyrotrophin-releasing hormone|الهرمون المطلق لموجهة الدرقية
+TRH|الهرمون المطلق لموجهة الدرقية
+thyroid-stimulating hormone|الهرمون المنبه للدرق
+TSH|الهرمون المنبه للدرق
+thyroxine|الثيروكسين
+triiodothyronine|ثلاثي يود الثيرونين
+T4|الثيروكسين
+T3|ثلاثي يود الثيرونين
+goitre|تضخم الغدة الدرقية
+diffuse|منتشر
+localized|موضعي
+solitary nodule|عقدة منفردة
+nodule|عقدة
+blood flow|جريان الدم
+thrill|رجفة محسوسة بالجس
+bruit|لغط وعائي مسموع
+Graves’ disease|داء غريفز
+palpitation|خفقان
+heat intolerance|عدم تحمل الحرارة
+fine tremor|رجفان دقيق
+overactive|مفرط النشاط
+appetite|الشهية
+bowel|الأمعاء
+hypothyroid|مصاب بقصور الدرق
+## Unit 19 — The eye
+eye|العين
+eyebrow|الحاجب
+eyelid|جفن العين
+eyelashes|رموش العين
+iris|القزحية
+pupil|الحدقة
+squint|حول
+strabismus|الحول
+drooping|تدلٍّ
+ptosis|تدلي الجفن
+oscillation|اهتزاز / تذبذب
+nystagmus|رأرأة
+lid lag|تأخر الجفن
+equal in size|متساوٍ في الحجم
+regular in outline|منتظم الشكل
+dilated|متوسع
+constricted|متقبض / متضيق
+react to light|يستجيب للضوء
+accommodation|المطابقة البصرية
+converge|يتقارب
+convergence|التقارب
+cataract|الساد / الماء الأبيض
+lens|عدسة العين
+retinopathy|اعتلال الشبكية
+retina|الشبكية
+hypertensive changes|تغيرات فرط ضغط الدم
+silver wiring|مظهر الأسلاك الفضية
+arteriovenous nipping|تضيق الوريد عند تقاطع الشرايين والأوردة
+flame-shaped haemorrhage|نزف بشكل اللهب
+cottonwool exudate|نضحة قطنية
+papilloedema|وذمة حليمة العصب البصري
+artery|شريان
+arteriole|شُرين
+dilation|توسع
+dilatation|توسع
+constriction|تضيق
+accommodate|يطابق / يركز على القريب
+react|يستجيب
+retinoscopy|فحص الشبكية
+ophthalmoscope|منظار العين
+haemorrhage|نزف
+exudate|نضحة
+nipping|تضيق عند التقاطع الوعائي
+## Unit 22 — The heart and circulation 1
+heart|القلب
+circulation|الدوران الدموي
+shortness of breath|ضيق النفس
+breathlessness|ضيق النفس
+dyspnoea|ضيق النفس
+exertion|الجهد
+at rest|أثناء الراحة
+orthopnoea|ضيق النفس عند الاستلقاء
+shortness of breath on exercise|ضيق النفس عند الجهد
+SOBOE|ضيق النفس عند الجهد
+resting heart rate|معدل ضربات القلب أثناء الراحة
+beat|ضربة قلبية
+beats per minute|ضربة في الدقيقة
+rhythm|نظم القلب
+regular|منتظم
+irregular|غير منتظم
+arrhythmia|اضطراب نظم القلب
+premature beat|ضربة مبكرة
+fibrillation|رجفان
+palpitations|خفقان
+mitral valve|الصمام التاجي
+valve replacement|استبدال الصمام
+atrial fibrillation|الرجفان الأذيني
+episode|نوبة
+attack|نوبة
+heart failure|فشل القلب
+cardiac output|النتاج القلبي
+left heart failure|فشل القلب الأيسر
+right heart failure|فشل القلب الأيمن
+peripheral oedema|وذمة محيطية
+swelling|تورم
+pitting oedema|وذمة انطباعية
+pillow|وسادة
+breathlessness on exertion|ضيق النفس عند الجهد
+breathlessness at rest|ضيق النفس أثناء الراحة
+ankle swelling|تورم الكاحلين
+## Unit 23 — The heart and circulation 2
+physical examination|الفحص السريري
+inspection|المعاينة / الفحص بالنظر
+palpation|الجس
+percussion|القرع
+auscultation|الإصغاء بالسماعة
+auscultate|يصغي بالسماعة
+examine|يفحص
+examination|فحص
+inspect|يعاين
+palpate|يجس
+percuss|يقرع
+cyanosis|الزرقة
+central cyanosis|زرقة مركزية
+peripheral cyanosis|زرقة محيطية
+clubbing|تعجر الأصابع
+radial pulse|النبض الكعبري
+pulse rate|معدل النبض
+peripheral pulse|نبض محيطي
+blood pressure|ضغط الدم
+jugular venous pressure|الضغط الوريدي الوداجي
+JVP|الضغط الوريدي الوداجي
+apex beat|ضربة القمة
+intercostal space|المسافة بين الأضلاع
+midclavicular line|الخط المنصف للترقوة
+thrill|رجفة محسوسة
+heart size|حجم القلب
+murmur|نفخة قلبية
+friction rub|احتكاك مسموع
+mitral area|منطقة الصمام التاجي
+harsh|خشن / شديد الصوت
+cardiac cycle|الدورة القلبية
+mid-systolic|انقباضي متوسط
+pan-systolic|انقباضي شامل
+early diastolic|انبساطي مبكر
+mid-diastolic|انبساطي متوسط
+late diastolic|انبساطي متأخر
+pre-systolic|قبل الانقباض
+aortic area|منطقة الصمام الأبهري
+pulmonary area|منطقة الصمام الرئوي
+tricuspid area|منطقة الصمام ثلاثي الشرفات
+valvular heart disease|مرض صمامات القلب
+precordium|المنطقة أمام القلب
+## Unit 24 — Infections
+infection|عدوى
+fever|حمى
+pyrexia|حمى
+temperature|ارتفاع الحرارة
+feverish|محموم
+febrile|حُمَّوي
+pyrexial|مصاب بالحمى
+afebrile|غير محموم
+apyrexial|دون حمى
+sweating|تعرق
+rigor|قشعريرة شديدة
+chill|قشعريرة
+microorganism|كائن دقيق
+virus|فيروس
+bacteria|بكتيريا
+fungus|فطر
+protozoa|أوالي / طفيليات أولية
+parasite|طفيلي
+microbe|ميكروب
+germ|جرثومة
+bug|ميكروب، تعبير عامي
+antibiotic|مضاد حيوي
+curable|قابل للعلاج
+non-infectious|غير معدٍ
+communicability|قابلية الانتقال
+transmission|انتقال العدوى
+outbreak|تفشٍّ
+epidemic|وباء
+vaccine|لقاح
+live attenuated vaccine|لقاح حي مضعف
+drug prophylaxis|وقاية دوائية
+catch a disease|يلتقط / يصاب بمرض
+pick up an infection|يلتقط عدوى
+endogenous|داخلي المنشأ
+exogenous|خارجي المنشأ
+pathogen|ممرض
+carrier|حامل للعدوى
+incubation period|فترة الحضانة
+period of infectivity|فترة العدوى
+glandular fever|حمى غدية
+hepatitis|التهاب الكبد
+malaria|الملاريا
+spleen|الطحال
+prophylaxis|الوقاية
+blood film|لطاخة دموية
+parasite in the blood|طفيلي في الدم
+AIDS|متلازمة نقص المناعة المكتسب
+Lyme disease|داء لايم
+rabies|داء الكلب
+cholera|الكوليرا
+tuberculosis|السل
+botulism|التسمم الوشيقي
+Legionnaires’ disease|داء الفيالقة
+## Unit 25 — Mental illness
+mental illness|مرض نفسي
+psychiatric disorder|اضطراب نفسي
+organic disorder|اضطراب عضوي
+functional disorder|اضطراب وظيفي
+dementia|خرف
+senile dementia|خرف الشيخوخة
+substance abuse|إساءة استعمال المواد
+alcoholism|إدمان الكحول
+drug abuse|إساءة استعمال المخدرات
+affect|الوجدان / الانفعال
+mood|المزاج
+affective disorder|اضطراب وجداني
+depression|اكتئاب
+major depression|اكتئاب شديد
+poor appetite|ضعف الشهية
+weight loss|فقدان الوزن
+sleep disturbance|اضطراب النوم
+insomnia|أرق
+fatigue|تعب
+psychomotor agitation|هياج نفسي حركي
+psychomotor retardation|تباطؤ نفسي حركي
+loss of interest|فقدان الاهتمام
+concentration|التركيز
+recurrent thoughts|أفكار متكررة
+suicide|انتحار
+suicidal|انتحاري
+obsessive compulsive disorder|اضطراب الوسواس القهري
+obsession|وسواس
+compulsion|فعل قهري
+stress|توتر
+anxiety|قلق
+panic attack|نوبة هلع
+behavioural syndrome|متلازمة سلوكية
+eating disorder|اضطراب الأكل
+personality disorder|اضطراب الشخصية
+mental retardation|إعاقة ذهنية
+schizophrenia|فصام
+delusion|وهم / اعتقاد باطل
+emotional state|حالة انفعالية
+behaviour|سلوك
+disturbed|مضطرب
+anxious|قَلِق
+affective|وجداني
+behavioural|سلوكي
+## Unit 26 — The nervous system 1
+nervous system|الجهاز العصبي
+central nervous system|الجهاز العصبي المركزي
+sensory function|الوظيفة الحسية
+motor function|الوظيفة الحركية
+hearing|السمع
+deafness|الصمم
+tinnitus|طنين الأذن
+sight|البصر
+blindness|العمى
+double vision|ازدواج الرؤية
+diplopia|ازدواج الرؤية
+blurring|تشوش الرؤية
+visual acuity|حدة البصر
+sensation|الإحساس
+numbness|الخدر
+anaesthesia|فقد الحس
+tingling|وخز / تنميل
+pins and needles|إحساس بالوخز
+paraesthesia|إحساس نخزي
+balance|التوازن
+unsteadiness|عدم الثبات
+ataxia|ترنح
+dizziness|دوخة
+vertigo|دوار
+weakness|ضعف
+paralysis|شلل
+tremor|رجفان
+abnormal gait|مشية غير طبيعية
+hoarseness|بحة الصوت
+slurred speech|كلام متثاقل / غير واضح
+loss of consciousness|فقدان الوعي
+fit|نوبة اختلاجية
+seizure|نوبة صرعية
+convulsion|اختلاج
+involuntary movement|حركة لا إرادية
+syncope|إغماء
+syncopal attack|نوبة إغماء
+fainting|الإغماء
+cerebral circulation|الدوران الدموي الدماغي
+urinary incontinence|سلس البول
+loss of control|فقدان السيطرة
+prodromal symptom|عَرَض بادري
+light-headedness|خفة الرأس
+warning|إنذار
+aura|أورة / إحساس سابق للنوبة
+consciousness|الوعي
+conscious|واعٍ
+unconscious|فاقد الوعي
+stress|توتر / ضغط نفسي
+## Unit 27 — The nervous system 2
+motor system|الجهاز الحركي
+muscle bulk|حجم العضلات
+wasting|ضمور عضلي
+muscle atrophy|ضمور العضلات
+muscle tone|توتر العضلات
+spasticity|تشنجية
+flaccidity|رخاوة
+flaccid|رخو
+muscle power|قوة العضلات
+coordination|التناسق الحركي
+gait|المشية
+reflex|منعكس
+tendon reflex|منعكس وتري
+knee jerk|منعكس الركبة
+tendon hammer|مطرقة الأوتار
+reflex hammer|مطرقة المنعكسات
+absent|غائب
+diminished|منخفض / ناقص
+normal|طبيعي
+brisk|مفرط / سريع
+plantar reflex|المنعكس الأخمصي
+downgoing|متجه إلى الأسفل
+plantar flexion|العطف الأخمصي
+upgoing toe|ارتفاع إصبع القدم
+extensor response|استجابة باسطة
+Babinski response|استجابة بابنسكي
+coma|غيبوبة
+comatose|في غيبوبة
+external stimulus|منبه خارجي
+Glasgow Coma Scale|مقياس غلاسكو للغيبوبة
+GCS|مقياس غلاسكو للغيبوبة
+eye opening|فتح العينين
+spontaneous|عفوي
+verbal response|الاستجابة اللفظية
+oriented|مدرك للزمان والمكان
+confused|مشوش
+inappropriate|غير مناسب
+incomprehensible|غير مفهوم
+motor response|الاستجابة الحركية
+obeys commands|ينفذ الأوامر
+localizes pain|يحدد موضع الألم
+withdraws|يسحب الطرف
+flexion|عطف
+extension|بسط
+tic|عُرّة حركية
+involuntary|لا إرادي
+Parkinson’s disease|مرض باركنسون
+## Unit 28 — Oncology
+oncology|علم الأورام
+neoplasm|ورم حديث التكوين
+malignant|خبيث
+benign|حميد
+cancer|سرطان
+tumour|ورم
+growth|نمو / كتلة
+lump|كتلة
+swelling|تورم
+mass|كتلة
+palpable|محسوس بالجس
+invasiveness|قابلية الغزو
+invade|يغزو
+invasion|غزو
+invasive|غازٍ
+spread|انتشار
+metastasis|نقيلة / انتقال الورم
+secondary|ورم ثانوي / نقيلة
+primary|الورم الأولي
+early stage|مرحلة مبكرة
+no sign of spread|لا توجد علامة على الانتشار
+cure|شفاء
+excise|يستأصل
+excision|استئصال
+surgery|جراحة
+radiotherapy|علاج بالأشعة
+chemotherapy|علاج كيميائي
+palliative treatment|علاج تلطيفي
+palliation|تلطيف الأعراض
+curative|شافٍ / علاجي بهدف الشفاء
+space-occupying lesion|آفة شاغلة للحيز
+intracranial pressure|الضغط داخل القحف
+headache|صداع
+vomiting|قيء
+visual disturbance|اضطراب بصري
+colon|القولون
+lumen|لمعة العضو
+obstruct|يسد / يعيق
+obstruction|انسداد
+obstructive|انسدادي
+bowel habit|عادات التبرز
+painless|غير مؤلم
+enlarging|متضخم / يزداد حجمًا
+night sweats|تعرق ليلي
+lymphoma|لمفوما / ورم لمفي
+lymphocyte|خلية لمفاوية
+lymph node|عقدة لمفاوية
+supraclavicular fossa|الحفرة فوق الترقوة
+axilla|الإبط
+inguinal area|المنطقة الأربية
+costal margin|حافة الأضلاع
+palpable liver|كبد محسوس بالجس
+## Unit 29 — Pregnancy and childbirth
+premature|مبكر / خديج
+trimester|الثلث من الحمل
+presentation|وضعية الجنين / العرض
+umbilical cord|الحبل السري
+stillborn|مولود ميت
+termination|إنهاء الحمل
+labour|المخاض
+caesarean section|عملية قيصرية
+miscarriage|إجهاض تلقائي
+abortion|إجهاض
+deliver|يولد / يلد
+delivery|ولادة
+induce|يحفز
+induction|تحريض
+miscarry|يجهض
+terminate|ينهي الحمل
+## Unit 30 — The respiratory system
+respiratory system|الجهاز التنفسي
+cough|سعال
+upper respiratory tract infection|عدوى الجهاز التنفسي العلوي
+URTI|عدوى الجهاز التنفسي العلوي
+productive cough|سعال منتج للبلغم
+non-productive cough|سعال غير منتج
+loose cough|سعال رطب / مصحوب ببلغم
+dry cough|سعال جاف
+sputum|قشع / بلغم
+phlegm|بلغم
+mucoid|مخاطي
+purulent|قيحي
+blood-stained|ممزوج بالدم
+haemoptysis|نفث الدم / سعال مدمى
+smoke heavily|يدخن بكثرة
+give up smoking|يقلع عن التدخين
+cough up|يسعل ويطرح
+get one’s breath back|يستعيد القدرة على التنفس
+auscultation|الإصغاء بالسماعة
+breath sounds|أصوات التنفس
+added sounds|أصوات إضافية
+crackles|خراخر / فرقعات
+wheezes|أزيز
+airway narrowing|تضيق المسالك الهوائية
+pleural rub|احتكاك جنبي
+pleural surface|السطح الجنبي
+pleurisy|التهاب الجنبة
+vocal resonance|الرنين الصوتي
+increased vocal resonance|زيادة الرنين الصوتي
+decreased vocal resonance|نقص الرنين الصوتي
+pneumonia|التهاب الرئة
+pneumothorax|استرواح الصدر
+chest expansion|تمدد الصدر
+respiratory rate|معدل التنفس
+jugular venous pressure|الضغط الوريدي الوداجي
+JVP|الضغط الوريدي الوداجي
+right-sided chest pain|ألم في الجانب الأيمن من الصدر
+shortness of breath|ضيق النفس
+pleuritic pain|ألم جنبي يزداد مع التنفس
+pulmonary embolus|صمّة رئوية
+A&E|قسم الحوادث والطوارئ
+no abnormality detected|لم يكتشف أي شذوذ
+posteriorly|خلفيًا
+lower zone|المنطقة السفلية
+## Unit 31 — Skin
+shingles|الحزام الناري
+spot|بقعة / بثرة
+blister|فقاعة جلدية
+small blister|فقاعة صغيرة
+pus|قيح
+pus-filled|ممتلئ بالقيح
+scab|قشرة جلدية
+scar|ندبة
+macule|لطخة
+scale|قشرة جلدية
+nodule|عقدة جلدية
+rash|طفح جلدي
+pink|وردي
+scattered|متناثر
+widespread|واسع الانتشار
+grouping|التوزع / التجمع
+location|الموضع
+distribution|التوزيع
+guttate psoriasis|الصدفية النقطية
+basal cell carcinoma|سرطان الخلايا القاعدية
+single|منفرد
+behind the ears|خلف الأذنين
+forehead|الجبهة
+trunk|الجذع
+limbs|الأطراف
+chest|الصدر
+abdomen|البطن
+lateral angle of the eye|الزاوية الوحشية للعين
+lesion|آفة جلدية
+`;
+
+/* ---------- تحليل البيانات ---------- */
+var UN=[],E=[],BK={};
+(function(){var ui=-1,g="";
+ DATA.split("\n").forEach(function(l){l=l.trim();if(!l)return;
+  if(l.indexOf("##")===0){ui++;UN.push({n:l.slice(2).trim(),e:[],seen:{}});g="";return}
+  if(l.charAt(0)==="#"){g=l.slice(1).trim();return}
+  var p=l.indexOf("|");if(p<0||ui<0)return;
+  var en=l.slice(0,p).trim(),ar=l.slice(p+1).trim(),k=en.toLowerCase()+"|"+ar,e=BK[k];
+  if(!e){e={k:k,en:en,ar:ar,u:[],i:E.length};BK[k]=e;E.push(e)}
+  if(!UN[ui].seen[k]){UN[ui].seen[k]=1;UN[ui].e.push({e:e,g:g});e.u.push(ui)}
+ })})();
+
+/* ---------- الحالة والتخزين ---------- */
+var ST;try{ST=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(x){ST={}}
+ST.w=ST.w||{};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(x){}}
+function F(e,f){var w=ST.w[e.k];return w&&w[f]?1:0}
+function setF(e,f,v){var w=ST.w[e.k]||(ST.w[e.k]={});if(v)w[f]=1;else delete w[f];save()}
+function listOf(f){return E.filter(function(e){return F(e,f)})}
+
+/* ---------- العلامات: شكل ولون لكل واحدة ---------- */
+var MK=[
+ {f:"h",n:"صعبة",c:"#F43F5E",d:"كلمات صعبة عليّ"},
+ {f:"r",n:"أنساها",c:"#A78BFA",d:"أعرفها بس أنساها دائماً"},
+ {f:"s",n:"محفوظة",c:"#FBBF24",d:"للرجوع إليها بسرعة"}
+];
+function MKo(f){for(var i=0;i<MK.length;i++)if(MK[i].f===f)return MK[i]}
+function ico(f,on,sz){var m=MKo(f),c=m.c,mu="#6b7280",fill=on?c:"none",st=on?c:mu,ink=on?"#10131a":mu,s;sz=sz||22;
+ if(f==="h")s='<path d="M12 2.5l8.5 9.5-8.5 9.5L3.5 12z" fill="'+fill+'" stroke="'+st+'" stroke-width="1.8" stroke-linejoin="round"/><rect x="11" y="7.5" width="2" height="6" rx="1" fill="'+ink+'"/><circle cx="12" cy="16.3" r="1.2" fill="'+ink+'"/>';
+ else if(f==="r")s='<circle cx="12" cy="12" r="9.3" fill="'+fill+'" stroke="'+st+'" stroke-width="1.8"/><path d="M16.5 9.2A5 5 0 1 0 17 13.5" fill="none" stroke="'+ink+'" stroke-width="1.9" stroke-linecap="round"/><path d="M17 6.2v3.4h-3.4" fill="none" stroke="'+ink+'" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>';
+ else s='<path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z" fill="'+fill+'" stroke="'+st+'" stroke-width="1.8" stroke-linejoin="round"/>';
+ return '<svg viewBox="0 0 24 24" width="'+sz+'" height="'+sz+'" aria-hidden="true">'+s+'</svg>'}
+
+/* ---------- CSS ---------- */
+var css=
+".tm-box{background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:14px;margin-bottom:12px}"+
+".tm-ttl{font-size:20px;font-weight:800;margin:2px 0}"+
+".tm-mu{color:var(--mu);font-size:13px;line-height:1.7}"+
+".tm-in{width:100%;box-sizing:border-box;font-size:19px;padding:13px 14px;direction:ltr;text-align:left}"+
+".tm-b{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--cd);color:var(--tx);border-radius:12px;padding:9px 14px;font-size:14px;font-weight:600}"+
+".tm-b.p{background:"+BLUE+";color:#06202e;border-color:"+BLUE+";width:100%;padding:13px;font-size:16px;margin-top:10px}"+
+".tm-b.s{width:100%;margin-top:8px;padding:11px}"+
+".tm-b.on{background:"+BLUE+";color:#06202e;border-color:"+BLUE+"}"+
+".tm-b[disabled]{opacity:.45;cursor:default}"+
+".tm-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}"+
+".tm-w{position:relative;background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:11px 13px;margin-bottom:8px;display:flex;gap:10px;align-items:center}"+
+".tm-w .tx{flex:1;min-width:0}"+
+".tm-en{direction:ltr;text-align:left;font-weight:800;font-size:17px;line-height:1.5;word-break:break-word}"+
+".tm-ar{font-size:15px;line-height:1.7;margin-top:1px}"+
+".tm-ar.hid{filter:blur(7px);cursor:pointer;user-select:none}"+
+".tm-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}"+
+".tm-tag{font-size:11px;color:var(--mu);background:var(--bd);border-radius:10px;padding:1px 8px}"+
+".tm-act{display:flex;gap:2px;flex:none}"+
+".tm-ib{font:inherit;cursor:pointer;background:transparent;border:0;padding:6px;border-radius:10px;line-height:0}"+
+".tm-ib:active{background:var(--bd)}"+
+".tm-g{margin:14px 0 6px;font-size:13px;color:"+BLUE+";font-weight:800;direction:ltr;text-align:left}"+
+".tm-sug{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}"+
+".tm-chip{padding:6px 12px;border-radius:20px;background:var(--bd);font-size:14px;cursor:pointer;direction:ltr}"+
+".tm-ul{display:grid;gap:8px}"+
+".tm-u{font:inherit;cursor:pointer;text-align:start;background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;color:var(--tx);display:flex;justify-content:space-between;align-items:center;gap:8px}"+
+".tm-u b{direction:ltr;text-align:left;font-size:15px}"+
+".tm-u span{color:var(--mu);font-size:13px;flex:none}"+
+".tm-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}"+
+".tm-pill{font:inherit;cursor:pointer;background:var(--cd);border:1.5px solid var(--bd);border-radius:16px;padding:10px 4px;color:var(--tx);display:flex;flex-direction:column;align-items:center;gap:3px;font-size:13px;font-weight:700}"+
+".tm-pill i{font-style:normal;font-size:18px;font-weight:800}"+
+".tm-card{text-align:center;padding:26px 14px}"+
+".tm-big{direction:ltr;font-size:30px;font-weight:800;line-height:1.4;word-break:break-word}"+
+".tm-bigar{font-size:24px;font-weight:800;line-height:1.6;margin-top:12px;color:var(--lm)}"+
+".tm-note{margin-top:10px;font-size:14px;font-weight:700;text-align:center}"+
+".tm-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}"+
+".tm-ok{background:#14532d;border-color:#22a559;color:#fff}.tm-no{background:#7f1d1d;border-color:#e5484d;color:#fff}"+
+".tm-ok,.tm-no{font:inherit;cursor:pointer;border:1.5px solid;border-radius:14px;padding:14px;font-size:16px;font-weight:800}";
+var stl=document.createElement("style");stl.textContent=css;document.head.appendChild(stl);
+
+/* ---------- أدوات ---------- */
+var T={tab:0,q:"",unit:null,list:"h",hide:0,rv:null,keep:0};
+var TABS=["بحث","الوحدات","قوائمي","مراجعة"];
+function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.random()*(i+1)|0,t=a[i];a[i]=a[j];a[j]=t}return a}
+function el(tag,cls,html,css){var d=document.createElement(tag);if(cls)d.className=cls;if(html!=null)d.innerHTML=html;if(css)d.style.cssText=css;return d}
+function nz(s){return String(s||"").toLowerCase().replace(/[’‘`´]/g,"'").trim()}
+function nzA(s){return String(s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه")}
+function lev(a,b){var m=a.length,n=b.length,d=[],i,j;for(i=0;i<=m;i++)d[i]=[i];for(j=1;j<=n;j++)d[0][j]=j;for(i=1;i<=m;i++)for(j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a.charAt(i-1)===b.charAt(j-1)?0:1));return d[m][n]}
+function search(q){q=q.trim();if(!q)return[];var r=[];
+ if(/[\u0600-\u06FF]/.test(q)){var a=nzA(q);E.forEach(function(e){var p=nzA(e.ar).indexOf(a);if(p>=0)r.push([p===0?0:1,e])})}
+ else{var l=nz(q);E.forEach(function(e){var x=nz(e.en);if(x===l)r.push([0,e]);else if(x.indexOf(l)===0)r.push([1,e]);else if((" "+x).indexOf(" "+l)>=0)r.push([2,e]);else if(x.indexOf(l)>=0)r.push([3,e])})}
+ r.sort(function(a,b){return a[0]-b[0]||a[1].en.length-b[1].en.length||a[1].i-b[1].i});return r.map(function(x){return x[1]})}
+function near(q){var l=nz(q),seen={},r=[];if(l.length<3)return r;E.forEach(function(e){var x=nz(e.en);if(seen[x])return;seen[x]=1;var d=lev(l,x.slice(0,Math.max(l.length,3)+1)),d2=lev(l,x);var m=Math.min(d,d2);if(m<=2)r.push([m,e.en])});r.sort(function(a,b){return a[0]-b[0]});return r.slice(0,6).map(function(x){return x[1]})}
+
+/* ---------- صف كلمة ---------- */
+function wordRow(e,o){o=o||{};
+ var r=el("div","tm-w"),tx=el("div","tx"),en=el("div","tm-en",esc(e.en)),ar=el("div","tm-ar"+(T.hide&&!o.show?" hid":""),esc(e.ar));
+ ar.onclick=function(){ar.classList.remove("hid")};
+ tx.appendChild(en);tx.appendChild(ar);
+ if(o.units){var tg=el("div","tm-tags");e.u.forEach(function(ui){tg.appendChild(el("span","tm-tag",esc(UN[ui].n.replace(/ — .*/,""))))});tx.appendChild(tg)}
+ r.appendChild(tx);
+ var ac=el("div","tm-act");
+ MK.forEach(function(m){var b=el("button","tm-ib",ico(m.f,F(e,m.f)));b.setAttribute("aria-label",m.n);
+  b.onclick=function(){var v=!F(e,m.f);setF(e,m.f,v);b.innerHTML=ico(m.f,v);paint();if(o.onflag)o.onflag(e,m.f,v)};ac.appendChild(b)});
+ r.appendChild(ac);
+ function paint(){var c=null;MK.forEach(function(m){if(!c&&F(e,m.f))c=m.c});r.style.borderRight=c?"4px solid "+c:""}
+ paint();return r}
+
+/* ---------- الصفحة ---------- */
+function page(){
+ var h='<div class="sh" style="--c:'+BLUE+'"><button class="bk" onclick="nav(\'eng\')">→</button><span class="pl">مصطلحات</span></div>'+
+ '<div class="tm-box"><div class="tm-ttl">🌐 مصطلحات الإنجليزية الطبية</div><div class="tm-mu">'+E.length+' كلمة · '+UN.length+' وحدة. اكتب الكلمة لتعرف معناها، وعلّم الصعب والمنسي لتراجعه.</div></div>'+
+ '<div class="tabs" style="--c:'+BLUE+'">'+TABS.map(function(t,i){return '<button class="'+(i===T.tab?"on":"")+'" data-t="'+i+'">'+t+'</button>'}).join("")+'</div><div id="tmb"></div>';
+ APP.innerHTML=h;
+ APP.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){T.tab=+b.dataset.t;T.rv=null;page()}});
+ var body=document.getElementById("tmb");
+ if(T.tab===0)tabSearch(body);else if(T.tab===1)tabUnits(body);else if(T.tab===2)tabLists(body);else tabReview(body);
+ if(!T.keep)window.scrollTo(0,0);T.keep=0}
+
+/* ---------- بحث ---------- */
+function tabSearch(b){
+ var inp=el("input","tm-in");inp.type="text";inp.placeholder="اكتب الكلمة بالإنجليزي… (أو بالعربي)";inp.value=T.q;inp.autocomplete="off";inp.spellcheck=false;
+ inp.setAttribute("autocapitalize","off");inp.setAttribute("autocorrect","off");
+ var res=el("div",null,null,"margin-top:10px");
+ b.appendChild(inp);b.appendChild(res);
+ function run(){T.q=inp.value;res.innerHTML="";var q=inp.value.trim();
+  if(!q){res.appendChild(el("div","tm-mu","اكتب أي كلمة من الوحدات (مثال: dyspnoea) وبيطلعلك معناها مباشرة. بتلاقي كمان نفس الكلمة إذا تكررت بوحدات ثانية.","text-align:center;padding:24px 10px"));return}
+  var r=search(q);
+  if(!r.length){res.appendChild(el("div","tm-mu","ما لقيت «"+esc(q)+"»","padding:10px 2px"));var n=/[\u0600-\u06FF]/.test(q)?[]:near(q);
+   if(n.length){res.appendChild(el("div","tm-mu","تقصد؟"));var sg=el("div","tm-sug");n.forEach(function(w){var c=el("span","tm-chip",esc(w));c.onclick=function(){inp.value=w;run()};sg.appendChild(c)});res.appendChild(sg)}return}
+  res.appendChild(el("div","tm-mu",r.length+" نتيجة"+(r.length>60?" (أول 60)":""),"margin-bottom:6px"));
+  r.slice(0,60).forEach(function(e){res.appendChild(wordRow(e,{units:1,show:0,onflag:function(){}}))})}
+ inp.oninput=run;run();
+ if(!T.q)setTimeout(function(){try{inp.focus()}catch(x){}},50)}
+
+/* ---------- الوحدات ---------- */
+function tabUnits(b){
+ if(T.unit==null){var g=el("div","tm-ul");
+  UN.forEach(function(u,i){var fl=u.e.filter(function(x){return F(x.e,"h")||F(x.e,"r")}).length;
+   var c=el("button","tm-u","<b>"+esc(u.n)+"</b><span>"+u.e.length+" كلمة"+(fl?" · "+fl+" ⚑":"")+"</span>");
+   c.onclick=function(){T.unit=i;page()};g.appendChild(c)});
+  b.appendChild(g);return}
+ var u=UN[T.unit],bar=el("div","tm-row"),bk=el("button","tm-b","← الوحدات"),hd=el("button","tm-b"+(T.hide?" on":""),"إخفاء الترجمة"),rv=el("button","tm-b","راجع هذه الوحدة");
+ bk.onclick=function(){T.unit=null;page()};hd.onclick=function(){T.hide=T.hide?0:1;T.keep=1;page()};rv.onclick=function(){startRv(u.e.map(function(x){return x.e}),"وحدة")};
+ bar.appendChild(bk);bar.appendChild(hd);bar.appendChild(rv);b.appendChild(bar);
+ b.appendChild(el("div","tm-ttl",esc(u.n),"direction:ltr;text-align:left;font-size:18px;margin-bottom:6px"));
+ var last=null;u.e.forEach(function(x){if(x.g&&x.g!==last){b.appendChild(el("div","tm-g",esc(x.g)));last=x.g}b.appendChild(wordRow(x.e,{}))})}
+
+/* ---------- قوائمي ---------- */
+function tabLists(b){
+ var pills=el("div","tm-pills");
+ MK.forEach(function(m){var n=listOf(m.f).length,p=el("button","tm-pill",ico(m.f,true,30)+"<span>"+m.n+"</span><i style='color:"+m.c+"'>"+n+"</i>");
+  p.style.borderColor=T.list===m.f?m.c:"";p.onclick=function(){T.list=m.f;T.keep=1;page()};pills.appendChild(p)});
+ b.appendChild(pills);
+ var m=MKo(T.list),L=listOf(m.f);
+ b.appendChild(el("div","tm-mu","<b style='color:"+m.c+"'>"+m.n+"</b> — "+m.d+(m.f==="r"?". تنضاف تلقائياً إذا نسيتها مرتين بالمراجعة بعد ما كنت تعرفها.":m.f==="h"?". تنضاف تلقائياً إذا ما عرفتها مرتين بالمراجعة.":"."),"margin-bottom:8px"));
+ if(!L.length){b.appendChild(el("div","tm-box","ما في كلمات هون بعد. علّم الكلمة بالأيقونة "+ico(m.f,true,18)+" من البحث أو الوحدات.","text-align:center"));return}
+ var bar=el("div","tm-row"),hd=el("button","tm-b"+(T.hide?" on":""),"إخفاء الترجمة"),rv=el("button","tm-b on","راجع هذه القائمة ("+L.length+")");
+ hd.onclick=function(){T.hide=T.hide?0:1;T.keep=1;page()};rv.onclick=function(){startRv(L,m.n)};
+ bar.appendChild(rv);bar.appendChild(hd);b.appendChild(bar);
+ L.forEach(function(e){b.appendChild(wordRow(e,{units:1,onflag:function(e2,f,v){if(f===m.f&&!v){T.keep=1;page()}}}))})}
+
+/* ---------- مراجعة ---------- */
+function tabReview(b){
+ var z=T.rv;
+ if(!z){
+  b.appendChild(el("div","tm-box","<div class='tm-ttl' style='font-size:17px'>اختر شو تراجع</div><div class='tm-mu'>بتشوف الكلمة الإنجليزية، فكّر بمعناها، اكشف، وقرر إذا عرفتها.</div>"));
+  MK.forEach(function(m){var L=listOf(m.f),c=el("button","tm-b s",ico(m.f,true,22)+" &nbsp;"+m.n+" ("+L.length+")");c.style.cssText="display:flex;align-items:center;gap:8px;justify-content:center;border-color:"+m.c+";width:100%;margin-top:8px;padding:13px";
+   c.disabled=!L.length;c.onclick=function(){startRv(L,m.n)};b.appendChild(c)});
+  var sel=el("select",null,null,"width:100%;margin-top:14px;direction:ltr;padding:12px;font-size:15px"),o=document.createElement("option");o.value="a";o.textContent="كل الوحدات";sel.appendChild(o);
+  UN.forEach(function(u,i){var x=document.createElement("option");x.value=i;x.textContent=u.n;sel.appendChild(x)});
+  b.appendChild(sel);var go=el("button","tm-b p","ابدأ مراجعة 20 كلمة عشوائية");
+  go.onclick=function(){var L=sel.value==="a"?E:UN[+sel.value].e.map(function(x){return x.e});startRv(shuf(L).slice(0,20),"عشوائي")};b.appendChild(go);return}
+ if(z.end)return rvEnd(b);
+ var e=z.list[z.i],w=ST.w[e.k]||{};
+ var h=el("div","tm-box");
+ h.appendChild(el("div",null,"<span>"+(z.i+1)+" / "+z.list.length+"</span><span style='float:left;color:var(--mu)'>"+esc(z.name)+"</span>","display:flex;justify-content:space-between;font-size:13px;color:var(--mu);margin-bottom:8px"));
+ var card=el("div","tm-card");card.appendChild(el("div","tm-big",esc(e.en)));
+ 
+ if(z.rev)card.appendChild(el("div","tm-bigar",esc(e.ar)));
+ h.appendChild(card);
+ if(z.note){h.appendChild(el("div","tm-note",z.note,"color:#fdba74"));z.note=""}
+ if(!z.rev){var r=el("button","tm-b p","اكشف المعنى");r.onclick=function(){z.rev=true;T.keep=1;page()};h.appendChild(r)}
+ else{var two=el("div","tm-two"),no=el("button","tm-no","❌ نسيتها"),ok=el("button","tm-ok","✅ عرفتها");
+  no.onclick=function(){rvAns(e,false)};ok.onclick=function(){rvAns(e,true)};two.appendChild(no);two.appendChild(ok);h.appendChild(two);
+  var fr=el("div",null,null,"display:flex;justify-content:center;gap:6px;margin-top:12px");
+  MK.forEach(function(m){var x=el("button","tm-ib",ico(m.f,F(e,m.f),28));x.onclick=function(){var v=!F(e,m.f);setF(e,m.f,v);x.innerHTML=ico(m.f,v,28)};fr.appendChild(x)});h.appendChild(fr)}
+ if(w.st>=3&&F(e,"h"))h.appendChild(el("div","tm-mu","عرفتها "+w.st+" مرات متتالية، ممكن تشيلها من «صعبة» بالأيقونة.","text-align:center;margin-top:8px"));
+ var q=el("button","tm-b s","إنهاء المراجعة");q.onclick=function(){T.rv=null;page()};h.appendChild(q);
+ b.appendChild(h)}
+function startRv(L,name){if(!L.length)return;T.tab=3;T.rv={list:shuf(L),i:0,rev:false,ok:0,bad:[],end:false,name:name,note:""};page()}
+function rvAns(e,ok){var z=T.rv,w=ST.w[e.k]||(ST.w[e.k]={}),msg="";w.t=Date.now();
+ if(ok){w.a=(w.a||0)+1;w.st=(w.st||0)+1;z.ok++}
+ else{w.st=0;z.bad.push(e);
+  if((w.a||0)>0){w.fg=(w.fg||0)+1;if(w.fg>=2&&!w.r){w.r=1;msg="🔁 انضافت لقائمة «أنساها»: نسيتها أكثر من مرة"}}
+  else{w.b=(w.b||0)+1;if(w.b>=2&&!w.h){w.h=1;msg="🔥 انضافت لقائمة «صعبة»"}}}
+ save();z.i++;z.rev=false;z.note=msg;if(z.i>=z.list.length)z.end=true;T.keep=0;page()}
+function rvEnd(b){var z=T.rv,n=z.list.length,h=el("div","tm-box");
+ h.appendChild(el("div","tm-ttl",(z.ok>=n*.8?"🔥 ممتاز":z.ok>=n*.5?"👍 كويس":"📚 كمّل تدريب")+" — "+z.ok+" / "+n));
+ if(z.bad.length){h.appendChild(el("div","tm-mu","الكلمات اللي نسيتها:","margin-top:8px"));z.bad.forEach(function(e){h.appendChild(wordRow(e,{show:1}))});
+  var rw=el("button","tm-b p","أعد الكلمات اللي نسيتها");rw.onclick=function(){startRv(z.bad,z.name)};h.appendChild(rw)}
+ var bk=el("button","tm-b s","رجوع");bk.onclick=function(){T.rv=null;page()};h.appendChild(bk);b.appendChild(h)}
+
+/* ---------- ربط الصفحة بالموقع ---------- */
+var old=window.PRAC;
+window.PRAC=function(h){if(h==="prac-terms"){try{page()}catch(x){APP.innerHTML='<div class="tm-box">تعذر فتح الصفحة: '+esc(x&&x.message||x)+'</div>'}return}return old?old.apply(this,arguments):undefined};
+try{if(location.hash.slice(1)==="prac-terms"&&typeof render==="function")render()}catch(x){}
 })();
 </script></body></html>
